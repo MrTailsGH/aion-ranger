@@ -7,6 +7,11 @@ on:
         description: "Arcana target JSON from the page"
         required: true
         type: string
+      char:
+        description: "Character folder: empty for Tails (Ranger), chanter for TailsChanter"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -27,12 +32,13 @@ jobs:
       - name: Validate and write arcana.json
         env:
           ARC_DATA: ${{ inputs.data }}
+          ARC_CHAR: ${{ inputs.char }}
         run: node scripts/save-arcana.mjs
       - name: Commit
         run: |
           git config user.name "armory-bot"
           git config user.email "armory-bot@users.noreply.github.com"
-          git add arcana.json
+          for f in arcana.json chanter/arcana.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Save arcana target"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done

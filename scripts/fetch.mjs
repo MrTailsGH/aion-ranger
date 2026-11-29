@@ -1,8 +1,9 @@
 // Pulls one character from the official AION 2 armory and writes data.json + history.json.
-// Run: node scripts/fetch.mjs   (settings in config.json)
+// Run: node scripts/fetch.mjs [folder]   (settings in <folder>/config.json; default: site root)
 import { readFile, writeFile } from "node:fs/promises";
 
-const cfg = JSON.parse(await readFile(new URL("../config.json", import.meta.url), "utf8"));
+const DIR = new URL("../" + (process.argv[2] ? process.argv[2].replace(/[^a-z0-9_-]/gi, "") + "/" : ""), import.meta.url);
+const cfg = JSON.parse(await readFile(new URL("config.json", DIR), "utf8"));
 const API = "https://aion2.plaync.com";
 const SEARCH = "https://api-search.plaync.com/aion2global/search/v2/character";
 const UA = { "User-Agent": "aion-ranger-page (personal character page)", "Accept": "application/json" };
@@ -63,10 +64,10 @@ const snap = {
 };
 const now = Date.now();
 const doc = { query: { region: cfg.region, server: info.profile?.serverName, name: info.profile?.characterName, characterId: cid, serverId: sid }, fetchedAt: now, snap };
-await writeFile(new URL("../data.json", import.meta.url), JSON.stringify(doc));
+await writeFile(new URL("data.json", DIR), JSON.stringify(doc));
 
 // 3. history: one point per change of Combat Power or Item Level
-const histUrl = new URL("../history.json", import.meta.url);
+const histUrl = new URL("history.json", DIR);
 let hist = [];
 try { hist = JSON.parse(await readFile(histUrl, "utf8")); } catch {}
 const cp = info.profile?.combatPower || 0;
