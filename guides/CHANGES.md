@@ -476,3 +476,18 @@
                                                           * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
     … и ещё 106
 
+
+## 2026-12-04 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 2, удалено: 2. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+                                              * Target 1700 (Including +300 with bow of blessing) For Ludra
+    	45
+
+**Удалено:**
+
+                                              * Target 1600 (Including +300 with bow of blessing) For Ludra
+    	35
+
