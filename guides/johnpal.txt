@@ -1342,6 +1342,8 @@ Hard Mode Sync Stones
 
 New Slot you substance morph up
 
+2026.12.08 - Adjusted Daeva board to drop some crit for damage tolerance and arrow scattershot to 14 so I could use my compass for 16 to test out stagger animation canceling during Ludra.
+
 2026.11.24 - Added in 5th stigma information.  Added in detailed parse information and thoughts on the changes after our version got the 1.5 minute change for Ranger.  Added in sorc 5th Stigma skill.
 
 2026.11.11 - Added in a section explaining the latest patch notes on TW/KR for combat overhaul.

@@ -491,3 +491,12 @@
                                               * Target 1600 (Including +300 with bow of blessing) For Ludra
     	35
 
+
+## 2026-12-09 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 1, удалено: 0. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    2026.12.08 - Adjusted Daeva board to drop some crit for damage tolerance and arrow scattershot to 14 so I could use my compass for 16 to test out stagger animation canceling during Ludra.
+
