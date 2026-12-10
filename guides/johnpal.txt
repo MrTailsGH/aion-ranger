@@ -34,6 +34,17 @@ Templar
 4. Templar Stigmas
 5. Templar Macro
 
+FAQ:
+
+Q: When did TW/KR get level 50?
+A: Season 4
+
+Q: When did TW/KR get level 25 Stigmas?
+A: Season 4
+
+Q: When did TW/KR get sixth Stigma?
+A: Season 4
+
 Some good Settings to change!
 Other stuff External Links
 
@@ -192,8 +203,8 @@ Titles
 
 Theostones
 
-* * 50% Crit Cap
-   * Target 1600 (Including +300 with bow of blessing) For Ludra
+* 50% Crit Cap
+   * Target 1700For Ludra
 * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
    * Targeting 1400 for Ludra
 

@@ -500,3 +500,25 @@
 
     2026.12.08 - Adjusted Daeva board to drop some crit for damage tolerance and arrow scattershot to 14 so I could use my compass for 16 to test out stagger animation canceling during Ludra.
 
+
+## 2026-12-10 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 9, удалено: 2. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    FAQ:
+    Q: When did TW/KR get level 50?
+    A: Season 4
+    Q: When did TW/KR get level 25 Stigmas?
+    A: Season 4
+    Q: When did TW/KR get sixth Stigma?
+    A: Season 4
+    * 50% Crit Cap
+       * Target 1700For Ludra
+
+**Удалено:**
+
+    * * 50% Crit Cap
+       * Target 1600 (Including +300 with bow of blessing) For Ludra
+
