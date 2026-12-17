@@ -233,18 +233,9 @@ Normal Mode 190,000,000
 RANGER BUILD AND INFORMATION
 This is a working guide and compile as we test and build out ranger in Aion 2 Global.
 
-5th Stigma Adjustments*
-Add Explosive Arrow as 5th Stigma as you get points.
-After testing for 2 hours explosive arrow was a slight DPS gain over griffons arrow at 20.  The griffons damage remains the same over the course of damage, the only benefit would be the crits from the tick damage on vaizels, but no major changes over 2.5m tests enough to warrant the change to account for crit reduction.
+Guide has been updated for NA 12/16/2026 including the combat rework.
 
-Highest Griffon 20 Explosive 15
-
-Highest Explosive 20 Griffon 15 Parse
-
-Latest Patch Note Findings
-Ranger TW/KR Update 11.11.26
-
-Ranger Video https://www.youtube.com/watch?v=otTvwv5pG1s&lc=UgxCssIrLabn67d7Q2V4AaABAg
+Ranger Video (legacy) https://www.youtube.com/watch?v=otTvwv5pG1s&lc=UgxCssIrLabn67d7Q2V4AaABAg
 
 Ranger
 1. Ranger Information
@@ -256,110 +247,12 @@ Ranger
 Craft Priorities Weapon > Guard >= Rings
 (reset for combat speed, very important for rangers)
 
-The combat rework is changing the overall flow of combat, I’m drafting up an outline as I test through the changes.
-
-Stigma Changes
-1. Vaizels Authority
-   1. Vaizels Authority now only reduces its own cooldown at level 20.
-   2. The third specialty at level 15 no longer enhances Hunter’s Soul and now Enhances Hunter’s Resolve.  You will most likely want to target Hunter’s resolve over Hunter’s soul on any passive lines on your sync lines with this change.
-      1.      3.         2. Supporting Fire
-      1. +15% Damage
-      2.            3. Bow of Blessing
-         1. Cooldown Reduced from 2m to 1m.  With the +5s duration we’re looking close to 50% uptime up from 25% in our version with CDR from Vaizels.
-         2.               4. Griffon Arrow
-            1. The level 10 perk now increases the duration by an additional 10 seconds up from 5 seconds.
-            2.                  5. Mother Nature’s Breath
-               1. Mother’s Nature embrace level 25 (5th) specialty is activated instead of a % chance.
-               2.                     6. Explosive Arrow
-                  1. Explosive Arrow now gains additional damage while inspiration is active on level 10, 20, and in addition will reduce the cooldown of explosive arrow by 50% if sent during inspiration.
-                  2.
-
-Combat Flow and Skills
-Precision -> Snare Shot -> Burst Arrow -> Explosive Arrow
-                     1. Marking Shot grants Precision and perfect chance for 10% instead of 5% now.
-                     1.                           2. Snare shot will apply the slow effect to the boss for 3 seconds, this might give us cause to get the skill to 16 for the increased slow duration for a more comfortable window.
-                        1.                              3.  Burst Arrow requires a slowed target (has the debuff) and grants inspiration IF precision is present.  Inspiration is a damage increase + 20% (Specialty 4)
-                           1.                                 4. Explosive Arrow has increased damage by 175% + 20% modifier from Inspiration when inspiration is present. Which in turn grants us [ARROW SCATTERSHOT] for 3 seconds (our stagger move).  This will most likely result in us needing to get Arrow Scattershot to 16 for the MASTERY reduction to allow for smooth rotation.
-                              1.                                    5. Arrow Scattershot now increases your element Damage boost by 1 stack up to 10 stacks upon triggering.  This effect lasts for 5 seconds and will refresh its duration if you scattershot again.  There will most likely be a use-case for the 16 specialty here to allow for cooldown reduction on masteries to sync up the new “burst” rotation.
-                                 1.
-
-Cooldown Issues
-We’re breaking apart our skills here to facilitate the new change.  Marking shot by itself is removed from the equation since we can have 100% uptime.  Pre scattershot seems clunky in initial testing.
-
-Skill Name
-	Mastery/Stigma
-	Cooldown
-	Notes
-	Snare Shot
-	Mastery
-	15s
-	Slow effect persists for 3s
-	Burst Arrow
-	Mastery
-	20s
-	Grants Inspiration for 5s
-	Explosive Arrow
-	Stigma
-	25s (12.5s with level 25 Stigma)
-
-The above cooldowns means we’ll need to reduce our overall cooldowns by 10s using Arrow Scattershot (after explosive 25) to get our burst to get close to lining up again.  Need to test the cooldown reduction on scattershot.  Currently, I get 5 casts off in the window with a multi hit of 4 hits.  If all 4 hits count per cast that means we’ll be able to reduce our cooldowns by 10s per scattershot window which will line up the other cooldowns.
-
-Summary
-
-We’re getting a tactical nuke with Mark -> Snare -> Burst -> Explosive Arrow -> Scattershot for reset of masteries.
-
-The Stigma windows are also giving us bigger windows for damage instead of a pure uptime macro.
-
-I would probably think about saving arrow scattershot pieces to reach level 16 in it just in case.  You can target this on your compass and will only need to get it to +16 which would be 1 point in it.  So we could think about getting a +Deadshot/Gale and have +1 there and/or on a ring.  As a backup for “comfort” (doesn’t seem needed) you could also save something that gives you snare shot for a longer window to activate. The Snareshot window will require further testing.
-
-Hunter’s Soul will lose value with the 1.5x multiplier being removed and changed to Hunter’s Resolve.  Hunter’s Resolve will yield more damage with the new multiplier.
-                                    * Palace
-snapshot
-	PVE damage is reduced by 25%.
-	Aiming arrow
-	PVE damage is reduced by 10%.
-	Target arrow
-	The Precision effect adds a +20% increase to status ailment hit chance.
-Specialization No. 1 "Increase Perfect by 5% during duration" effect is changed to "Increase Perfect by 10%" effect.
-	awl arrow
-	The cooldown is changed from 5 seconds to 4 seconds.
-	Explosion Trap
-	The skill animation is improved to allow traps to be placed more quickly than before in place without moving.
-	snare arrow
-	The duration of the slow effect is changed from 5 seconds to 3 seconds.
-	Rupture arrow
-	PVE damage is increased by 10%.
-Changed so that the "Sensitivity" effect is gained upon hitting while in "Precision" state.
-"Sensitivity": Increases all elemental damage by 20% for 5 seconds
-Changed to deal 150% additional damage upon hitting in "Precision" state.
-Specialization 4's effect "Damage increases by up to 20% for fewer targets hit" is changed to "Increased additional damage in Precision state". (Additional damage 150% → 200%)
-The chance to reset the cooldown of Specialization 5's [Rupture Arrow] is changed from 25% to 35%.
-	Arrow barrage
-	As a basic effect, a Rapid Fire effect is added that increases all elemental damage amplification by 1% for 5 seconds upon hitting. (Stacks up to 10 times)
-	The power of Vaisel
-	Specialization 4 effect "50% chance to reduce all cooldowns by 1 second on critical hit during duration" is changed to "50% chance to reduce [Vaizel's Power] cooldown by 1 second on critical hit during duration".
-Specialization No. 3 "Increases [Hunter's Spirit] effect by 1.5x during duration" is changed to "Increases [Hunter's Resolve] effect by 1.5x".
-	Bow of Blessing
-	The recast time is changed from 2 minutes to 1 minute.
-	Explosive arrow
-	PVE damage is increased by 80%.
-When hitting while in the "Sensitive" state, the [Arrow Barrage] skill activation effect is added for 3 seconds.
-The effect "Increases damage by 20% when target is slowed or bound" is changed to "Increases additional damage by 25% while in Sensitive state".
-Specialization 1's "Reduce cooldown by 15 seconds" effect is changed to "Reduce cooldown by 20 seconds" effect.
-Specialization 2 effect "Increases damage to slowed and bound targets by an additional 10%" is changed to "Increases damage to sensitive effects by an additional 50%".
-Specialization 4 effect "Increases damage to slowed and bound targets by an additional 20%" is changed to "Increases damage to sensitive effects by an additional 125%".
-Specialization 5 "Reduces [Explosive Arrow] cooldown by 50% when hitting a target slowed or bound" effect is changed to "Reduces [Explosive Arrow] cooldown by 50% when hitting while in Sensitive state" effect.
-	Griffin arrow
-	The 2nd specialization effect "Increases duration of damage over time by 5 seconds" is changed to "Increases duration of damage over time by 10 seconds".
-	Support fire
-	PVE damage is increased by 15%.
-	The breath of nature
-	Specialization No. 5 “Increases chance of Nature effect activation by 25%” effect is changed to “Nature effect always activates” effect.
-
+Latest Patch Note Findings
+Ranger TW/KR Update 11.11.26
 Daevanion Board
 Starter (Fresh 45 + Mystery Dungeons)
-                                    * Please note that the starter board is missing some key nodes that you will need to fill in for your major skills.  The main objective is to take the key passives, actives, and avoid MP nodes.  Prioritize your damage over defensive passives.
-                                    * You unlock 1 board at a time and can just apply the points below as shown then move on to the next.
+* Please note that the starter board is missing some key nodes that you will need to fill in for your major skills.  The main objective is to take the key passives, actives, and avoid MP nodes.  Prioritize your damage over defensive passives.
+* You unlock 1 board at a time and can just apply the points below as shown then move on to the next.
 Nezekan
 
 Zikel
@@ -369,28 +262,53 @@ Vaizel
 Triniel
 
 Daevanion Board (400+)
+This includes arrow scattershot 14 from boards. (416)
+Some of the decisions were made based on the stats my ranger has/does not have.  I am over the crit cap so prioritized accordingly to reach certain parts of the board.  Feel free to tweak it or use it as a starting point.
 
 Ariel (WIP)
 
+Starting Ariel board (First dungeon)
+
 Ariel
-                                    * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
-                                    * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
-                                    * We’re focusing on Damage and Boss Tolerance and re-gaining tiles for more damage. 2026.11.11
-                                    *
+* There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+* We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+* We’re focusing on Damage and Boss Tolerance and re-gaining tiles for more damage. 2026.11.11
+*
+
+Finished board
 
 Skills
 Some skill and stigma loadouts will have different results based on your stat breakpoints, always test your build before and after!
 
 For which skill to level use the priorities listed below.
 
-Do not use scattershot (flashes on boss stagger) it’s a DPS loss.  You can use the ability for a  heal as well on stagger.
-
 Specialties
 
-                                       * NOTE: Skill levels may have different priorities.
-                                       *                                             * Below in the chart this would be “235” as in skill line 2, 3, and 5.
-                                          * Red highlights I haven’t checked/tested yet
-                                          * 50% Crit cap means we can run 35 at 16 and 235 (Over cap) or 135 (Mana reduction lul?)
+   * NOTE: Skill levels may have different priorities.
+   *         * Below in the chart this would be “235” as in skill line 2, 3, and 5.
+      * Red highlights I haven’t checked/tested yet
+      * 50% Crit cap means we can run 35 at 16 and 235 (Over cap) or 135 (Mana reduction lul?)
+      * Drill Dart Skill Speed
+      * Early game you run skill speed and later you can take the heal.
+      * Early-> Game (in order)
+      * Deadshot 16
+      * Burst 16
+      * Drill 16
+      * Scattershot 16
+      * Gale Arrow 16
+      * Tempest 16
+      * Snipe 16
+      * Late Game (In Order)
+      * Deadshot 20
+      * Drill 16 -> 20 (Combat Speed dependent, heal or skill speed)
+      * Burst 16 -> 20 (Multi + Flat)
+      * Tempest 16 -> 20 (Flat damage increase to skill)
+      * Gale 16 -> 20 (Mobility)
+      * Snipe 16 -> 20 (Damage Specialty)
+      * Scattershot 16
+      * Arrow scattershot is now a key skill in the overall rotation and flow of our combat.  The below setups were mostly tested with 16 scattershot reducing mastery cooldowns.  If you’re below 16 scattershot you will still gain the benefit of element damage up, but only need to scattershot 10 times to reach the ceiling of the buff any further casts due to its low damage contribution will be a potential DPS loss.  You will want to potentially move arrowscattershot from your macro to optimize this if you care
+      * Burst Arrow - The changes below are all outlined with Burst Arrow at 16 to offer the increased duration of inspiration allowing for a longer window of arrow scattershot.
+      * Explosive Arrow - The testing below was done with 20 explosive arrow, you will still have similar experience and results with a little less uptime.
 
 Skill
 	Level 8
@@ -407,8 +325,8 @@ Skill
 	Tempest Shot
 	3
 	23
-	35 (Over 50% crit) otherwise 2/5
-	235
+	35
+	135
 	Very High
 	Snare
 	2 | 3 Mobility
@@ -419,18 +337,19 @@ Skill
 	3
 	13
 
-	High
+	Medium
 	Drill Dart
 	3
 	34
-	35
-	345
-	High
+	45
+	145
+	Very High
 	Arrow Scattershot
+	1 (Heal)
+	34
+	35 (mobility)
 
-	14
-
-	NOPE
+	Very High
 	Gale Arrow
 	1
 	14
@@ -446,8 +365,8 @@ Skill
 	2
 	34
 	45
-
-	High
+	245 | 345* Mobility
+	Very High
 	Suppressing Arrow
 	1
 	13
@@ -467,9 +386,9 @@ Passive
 	Hunter’s Resolve
 	Very High
 	Hunter’s Soul
-	Very High
-	Concentrated Fire
 	High
+	Concentrated Fire
+	Medium
 	Melee Fire
 	Medium
 	Rooting Eye
@@ -484,15 +403,16 @@ Passive
 	Low
 
 Buffs
-                                          * Vaizels Authority
-                                          * Big Self buff
-                                          * At 20 Crits reset all cooldowns including self buff
-                                          * Bow of Blessing
-                                          * Big self buff
-                                          * Supporting Fire*
-                                          * 1.5% Life steal on chance to hit + additional damage
-                                          * Marking Shot*
-                                          * Watch your buff above your mana bar.  Cast it and don’t recast until it’s at 1 second, if you cast on cooldown it is a DPS loss.
+      * Vaizels Authority
+      * Big Self buff
+      * At 20 Crits reset self cooldowns.
+      * Bow of Blessing
+      * Big self buff
+      * Supporting Fire*
+      * 1.5% Life steal on chance to hit + additional damage
+      * Shield
+      * Marking Shot*
+      * Watch your buff above your mana bar.  Cast it and don’t recast until it’s at <3 second, if you cast on cooldown it is a DPS loss.
 
 ACTIVE SKILLS
 Snipe
@@ -643,6 +563,12 @@ Explosive Arrow
 	20
 	16
 	20
+	375 Stigma
+	20
+	20
+	20
+	20
+	20
 
 Why Explosive Arrow over Griffon Early Game?
 They do the same damage early, but you can reduce the cooldown of explosive arrow by 15s at rank 1. We swap to Griffon at 15 which has dot damage which helps proc other effects.
@@ -653,78 +579,210 @@ You can clear the first 10 levels of the far left bosses (First column and spend
 
 Shugo Festival Shop
 Abyss Shop
-                                          * Abyss Farm Siege
-                                          * Abyss Commands
-                                          * Nornir Commands
-                                          * Duties
-                                          * Abyss Corridors
-                                          * Supply Request
+      * Abyss Farm Siege
+      * Abyss Commands
+      * Nornir Commands
+      * Duties
+      * Abyss Corridors
+      * Supply Request
 Ranger Stat priorities and map (Note this is a working document, updating it as I go)
 https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0#gid=0
 
-                                          * Currently Evaluating Crit Damage caps
-                                          * Precision Increases Accuracy by a multiplier
-                                          * Natura = +1 Precision per pet to 3
-                                          * 50% Crit Cap
-                                          * Target 1700 (Including +300 with bow of blessing) For Ludra
-                                          * 10 crit = 1%
-                                          * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
-                                          * Targeting 1400 for Ludra
+      * Currently Evaluating Crit Damage caps
+      * Precision Increases Accuracy by a multiplier
+      * Natura = +1 Precision per pet to 3
+      * 50% Crit Cap
+      * Target 1700 (Including +300 with bow of blessing) For Ludra
+      * 10 crit = 1%
+      * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
+      * Targeting 1400 for Ludra
+      * Updated stat priorities for the new scales card and punishment set.
 
 Macro Setup
-                                          1. Setup your Skills vertically like below
-                                          1. While leveling, just add what you have as you go
-                                          2. AUTOMATIC/LAZY
-                                          1.                                                3. MANUAL
-                                             1.                                                2. More damage with efficient usage (plan around boss dying soon/next boss/mechanic windows)
-                                                4.                                                 2. Set up your Macro by clicking THE MACRO button in the top right of your skills
-                                                1.
-                                                2. Click each skill and select the horizontal (main row) skill
-                                                3. AUTOMATIC/LAZY LEVELING
-                                                   1.                                                         4. MANUAL (MORE DAMAGE)
-                                                      1.                                                            3.                                                          4. Enter your settings and bind the macro key
-                                                         1.
+Arrow scattershot is now a key skill in the overall rotation and flow of our combat.  The below setups were mostly tested with 16 scattershot reducing mastery cooldowns.  If you’re below 16 scattershot you will still gain the benefit of element damage up, but only need to scattershot 10 times to reach the ceiling of the buff any further casts due to its low damage contribution will be a potential DPS loss.  You will want to potentially move arrowscattershot from your macro to optimize this if you care
+
+Burst Arrow - The changes below are all outlined with Burst Arrow at 16 to offer the increased duration of inspiration allowing for a longer window of arrow scattershot.
+
+Explosive Arrow - The testing below was done with 20 explosive arrow, you will still have similar experience and results with a little less uptime.
+
+      1. Setup your Skills like below
+      1. Burst in macro, ceiling build 1.  Manual cast of buffs, marking shot, deadshot, hitting explosive arrow when inspiration sound/visual appear.  You will have 1 window every 4th cycle where you will hold explosive shot and not send it during the inspiration window due to cooldown misalignment.  The downside of build D vs build A would be if the boss is leaving soon/left and you just sent your buff you have less control of when that happens.
+      1.            2.  Ceiling build 2, more control burst not in macro. Need to focus on marking shot manual cast.  You will have windows where you need to cast when the buff is less than 5 seconds before your burst arrow + explosive window.  Your scattershot will mess with your ability to cast deadshot during your burst window.  You will want to potentially let go of your right click for a brief moment to start the deadshot cast.  You do not want to waste a cast during your inspiration window.  Buffs > Mark > Deadshot on cooldown, burst + explosive, while holding macro.  You may also want to run 3 and 5 as specialties over 4 and 5 for comfort in fights.
+         1.               3. Comfort/Easier build, smoother gameplay but less damage.  This will mean you only need to focus on the cooldown of explosive arrow and keeping deadshot on cooldown. You will have a updated/faster movement of marking shot and only lose a some of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  Buffs >  Deadshot on cooldown, explosive on INSPIRATION, while holding macro.
+            1.                  1. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
+               2.                     1. If you use this setup you may need to let go of your right click in your burst window when scattershot is taking priority in order to deadshot.
+                  4. Lazy Buffs in Macro, comparable damage with mostly full automation.  You will have a updated/faster movement of marking shot and only lose a tiny bit of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  You will need to focus on every time the sound queue or visual happens for your inspiration pops. Prioritize hitting your deadshot and explosive arrow on cooldown.  Do not send explosive arrow if inspiration is not up.
+                  1.                     2.                        1. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
+
+                     5.                      2. Set up your Macro by clicking THE MACRO button in the top right of your skills
+                     1.
+                     2. Click each skill and select the horizontal (main row) skill
+                     3. Ceiling A  (Less Manual)
+                        1.                              4. Ceiling B (More focused, manual)
+                           1.                                 5. Comfort Build (Manual) C
+                              1.                                    6. Lazy Macro D
+                                 1.                                       3.                                     4. Enter your settings and bind the macro key
+                                    1.
 
 Rotation
-                                                            1. Hold left and right click
-                                                            2. Marking Shot
-                                                            1. Marking shot lasts longer than the cooldown so make sure to wait until it’s at 1 second before recasting. (Especially with Vaizels 20)
-                                                            2. Marking shot has a movement component if you’re actively holding a direction, use it for a stamina free move.
-                                                            3. Self Buff necessary for damage windows or automate with macro
-                                                            4. Manually Cast Deadshot (Hold until Max)
-
-1+2 are also used for PVP/PVE grinding.
-You can move the buffs (Supporting fire, Vaizels, and Guardian out of your macro for more control of your damage and burst in later content)
-Swap Griffon and Explosive in your macro depending on your stigma.
+                                       1. Buff
+                                       1. Vaizels
+                                       2. Bow of Blessing
+                                       3. Supporting Fire
+                                       2. Marking Shot
+                                       1. Marking shot must be kept up at all times, modify your interface to better track if it is not in your macro.
+                                       2. Marking shot has a movement component if you’re actively holding a direction, use it for a stamina free move.
+                                       3. Damage Cycle
+                                       1. Manually Cast Deadshot (Hold until Max)
+                                       2. Burst Arrow (If manual)
+                                       1. This skill triggers INSPIRATION.
+                                       2. In game buff tracker shows inspiration as a phoenix flying
+                                       1.                                             3. Visual representation of inspiration over your characters head.
+                                          4. There is an audio queue that sounds like - SHWINNKKKK
+                                             3. Explosive Arrow
+                                             1. Make sure to only send explosive arrow within the INSPIRATION window.
+                                             1. In game buff tracker shows inspiration as a phoenix flying
+                                             1.                                                   2. Visual representation of inspiration over your characters head.
+                                                3. There is an audio queue that sounds like - SHWINNKKKK
 
 Why do you have drill dart/tempest twice?
-At level 16 you can have two charges of it, it is also tied to your mana “dump” tempest shot which will use itself twice through the cycle of the macro 1234.
+At level 16 you can have two charges of it, it is also tied to your mana “dump” tempest shot which will use itself twice through the cycle of the macro.  You will gain about 10% more tempest shots/scatters during the window over the course of a fight.
 
-Left image is with double drill dart, 3 stack macro.
-Right is with 2 macro simplified.
+Skill Name
+	Changes
+	Tempest Shot
+	PvE damage will be decreased by approximately 25%.
+MP cost will be changed from 120 to 70.
+	Snare Shot
+	The duration of Slow will be changed from 5s to 3s.
+	Marking Shot
+	The condition for gaining Precision will be changed from "on hit" to "on use."
+Burst Arrow will be activated immediately upon using Marking Shot.
+The Precision effect that increases Critical Hit by 300 will be changed to increase Critical Hit by 300 and All Element Damage Boost by 5%.
+	Drill Dart
+	PvE damage will be increased by approximately 30%.
+Cooldown will be changed from 5s to 4s.
+The base Incoming Heal reduction will be increased from 60% to 75%.
+An effect that reduces HP absorption by 37.5% will be added.
+	Arrow Scattershot
+	PvP damage will be decreased by approximately 30%.
+A Barrage effect that increases All Element Damage Boost by 1% for 5s on hit will be added as a base effect. (Stacks up to 10 times.)
+Specialty 1: HP absorption will be changed from 5% to 1.5%.
+	Explosion Trap
+	The skill animation will be improved to place the trap more quickly than before without moving.
+Specialty 3: The effect that deals additional damage after 3s will be changed to remove Protective Shields.
+	Burst Arrow
+	PvE damage will be increased by approximately 100%.
+PvP damage will be increased by approximately 30%.
+Cooldown will be changed from 20s to 15s.
+The activation condition for Burst Arrow will be changed from targets affected by Root or Slow to having Precision.
+Using Burst Arrow will grant the Resonance effect.
+- Resonance: Increases All Element Damage Boost by 20% for 5s.
+Specialty 4: The effect that increases damage by up to 20% as the number of targets hit decreases will be changed to deal additional damage on hit with [Burst Arrow].
+Specialty 5: The 25% chance to reset [Burst Arrow] cooldown will be changed to increase the duration of Resonance by 2s.
+	Deadshot
+	PvE damage will be increased by approximately 30%.
+	Vaizel's Authority
+	Specialty 3: The effect that increases the [Hunter's Soul] effect by 1.5 times for the duration will be changed to increase the [Hunter's Resolve] effect by 1.5 times.
+Specialty 4: The 50% chance to reduce all cooldowns by 1s on a critical hit for the duration will be changed to a 50% chance to reduce the cooldown of [Vaizel's Authority] by 1s on a critical hit for the duration.
+	Bow of Blessing
+	Cooldown will be changed from 2 minutes to 1 minute.
+	Ambush Kick
+	Specialty 2: The Protective Shield equal to 10% of HP will be changed to Stealth for 1s.
+Specialty 5: The Protective Shield equal to 20% of HP will be changed to Stealth for 2s.
+	Mother Nature’s Breath
+	Duration will be changed from 6s to 10s.
+The recovery amount of the Mother Nature effect will be changed from 25% to 35%.
+	Griffon Arrow
+	Specialty 2: The effect that increases the duration of damage over time by 5s will be changed to increase it by 10s.
+	Explosive Arrow
+	PvE damage will be increased by approximately 80%.
+An effect that activates [Arrow Scattershot] for 3s when used during Resonance will be added.
+The effect that increases damage by 20% against targets affected by Slow and Root will be changed to increase additional damage by 50% during Resonance.
+Specialty 1: The cooldown reduction will be changed from 15s to 20s.
+Specialty 2: The effect that increases damage by an additional 10% against targets affected by Slow and Root will be changed to increase damage by an additional 50% during Resonance.
+Specialty 4: The effect that increases damage by an additional 20% against targets affected by Slow and Root will be changed to reduce [Explosive Arrow] cooldown by 50% on hit during Resonance.
+	Assault Smite
+	The effect that increases Defense by up to 20% for 5s in proportion to the number of targets hit will be changed to increase Defense and All Element Tolerance by up to 80% for 5s in proportion to the number of targets hit.
+Cooldown reduction effects will no longer apply.
+Skill speed will be increased by 50%.
+	Supporting Fire
+	PvE damage will be increased by approximately 15%.
+A Protective Shield equal to 30% of HP for 30s will be added to the base effect.
 
-Updated Macro Information
+The combat rework is changing the overall flow of combat, I’m drafting up an outline as I test through the changes.
 
-Griffon 20, Explosive 15
+Stigma Changes
+                                                   1. Vaizels Authority
+                                                   1. Vaizels Authority now only reduces its own cooldown at level 20.
+                                                   2. The third specialty at level 15 no longer enhances Hunter’s Soul and now Enhances Hunter’s Resolve.  You will most likely want to target Hunter’s resolve over Hunter’s soul on any passive lines on your sync lines with this change.
+                                                   1.                                                         3.                                                            2. Supporting Fire
+                                                         1. +15% Damage
+                                                         2.                                                               3. Bow of Blessing
+                                                            1. Cooldown Reduced from 2m to 1m.  With the +5s duration we’re looking close to 50% uptime up from 25% in our version with CDR from Vaizels.
+                                                            2.                                                                  4. Griffon Arrow
+                                                               1. The level 10 perk now increases the duration by an additional 10 seconds up from 5 seconds.
+                                                               2.                                                                     5. Mother Nature’s Breath
+                                                                  1. Mother’s Nature embrace level 25 (5th) specialty is activated instead of a % chance.
+                                                                  2.                                                                        6. Explosive Arrow
+                                                                     1. Explosive Arrow now gains additional damage while inspiration is active on level 10, 20, and in addition will reduce the cooldown of explosive arrow by 50% if sent during inspiration.
+                                                                     2.
 
-Griffon 15 Explosive 20
+Combat Flow and Skills
+Precision -> Snare Shot -> Burst Arrow -> Explosive Arrow
+                                                                        1. Marking Shot grants Precision and perfect chance for 10% instead of 5% now.
+                                                                        1.                                                                              2. Snare shot will apply the slow effect to the boss for 3 seconds, this might give us cause to get the skill to 16 for the increased slow duration for a more comfortable window.
+                                                                           1.                                                                                 3.  Burst Arrow requires a slowed target (has the debuff) and grants inspiration IF precision is present.  Inspiration is a damage increase + 20% (Specialty 4)
+                                                                              1.                                                                                    4. Explosive Arrow has increased damage by 175% + 20% modifier from Inspiration when inspiration is present. Which in turn grants us [ARROW SCATTERSHOT] for 3 seconds (our stagger move).  This will most likely result in us needing to get Arrow Scattershot to 16 for the MASTERY reduction to allow for smooth rotation.
+                                                                                 1.                                                                                       5. Arrow Scattershot now increases your element Damage boost by 1 stack up to 10 stacks upon triggering.  This effect lasts for 5 seconds and will refresh its duration if you scattershot again.  There will most likely be a use-case for the 16 specialty here to allow for cooldown reduction on masteries to sync up the new “burst” rotation.
+                                                                                    1.
 
+Cooldown Issues
+We’re breaking apart our skills here to facilitate the new change.  Marking shot by itself is removed from the equation since we can have 100% uptime.  Pre scattershot seems clunky in initial testing.
+
+Skill Name
+	Mastery/Stigma
+	Cooldown
+	Notes
+	Snare Shot
+	Mastery
+	15s
+	Slow effect persists for 3s
+	Burst Arrow
+	Mastery
+	20s
+	Grants Inspiration for 5s
+	Explosive Arrow
+	Stigma
+	25s (12.5s with level 25 Stigma)
+
+The above cooldowns means we’ll need to reduce our overall cooldowns by 10s using Arrow Scattershot (after explosive 25) to get our burst to get close to lining up again.  Need to test the cooldown reduction on scattershot.  Currently, I get 5 casts off in the window with a multi hit of 4 hits.  If all 4 hits count per cast that means we’ll be able to reduce our cooldowns by 10s per scattershot window which will line up the other cooldowns.
+
+Summary
+
+We’re getting a tactical nuke with Mark -> Snare -> Burst -> Explosive Arrow -> Scattershot for reset of masteries.
+
+The Stigma windows are also giving us bigger windows for damage instead of a pure uptime macro.
+
+I would probably think about saving arrow scattershot pieces to reach level 16 in it just in case.  You can target this on your compass and will only need to get it to +16 which would be 1 point in it.  So we could think about getting a +Deadshot/Gale and have +1 there and/or on a ring.  As a backup for “comfort” (doesn’t seem needed) you could also save something that gives you snare shot for a longer window to activate. The Snareshot window will require further testing.
+
+Hunter’s Soul will lose value with the 1.5x multiplier being removed and changed to Hunter’s Resolve.  Hunter’s Resolve will yield more damage with the new multiplier.
 SORC BUILD AND INFORMATION
 This is a working guide and compile as we test and build out sorc in Aion 2 Global.
 Video guide
 https://youtu.be/jYVsMQpsavs?si=af51fJnouSCfGiRl
 
 Sorc
-                                                            1. Sorc Information
-                                                            2. Sorc Daevanion Board
-                                                            3. Sorc Skills and Specialties
-                                                            4. Sorc Macro & Rotation
-                                                            5. Sorc Stigma
-                                                            6. Sorc Stat Prio
+                                                                                       1. Sorc Information
+                                                                                       2. Sorc Daevanion Board
+                                                                                       3. Sorc Skills and Specialties
+                                                                                       4. Sorc Macro & Rotation
+                                                                                       5. Sorc Stigma
+                                                                                       6. Sorc Stat Prio
 
 Ariel
-                                                            * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
-                                                            * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+                                                                                       * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+                                                                                       * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
 
 Skills
 Some skill and stigma loadouts will have different results based on your stat breakpoints, always test your build before and after!
@@ -732,10 +790,10 @@ Some skill and stigma loadouts will have different results based on your stat br
 For which skill to level use the priorities listed below.
 
 Ice Chain is used early to mid game in your macro for a DPS increase until you reach 16 on a few skills AND CDR/CS breakpoints.  You can also put this in your macro for better AOE/Leveling early game.  It can still be a DPS increase even after reaching the breakpoints.  TEST YOUR SKILLS!
-                                                            * Wish
-                                                            * Hellfire
-                                                            * Blaze
-                                                            * Flame Arrow
+                                                                                       * Wish
+                                                                                       * Hellfire
+                                                                                       * Blaze
+                                                                                       * Flame Arrow
 
 After some testing (samples below) Blaze 16, Flame 16, Wish 16 is where I found the breakpoint with 8.8% CDR to where I could take Ice Chain out, but since it is break even or slightly ahead I’m leaving it in for now for better farming and corridors.
 
@@ -745,9 +803,9 @@ Flame Scattershot can be used for heal (level 8) OR pushed to 16 in edge case sc
 
 Specialties
 
-                                                            * NOTE: Skill levels may have different priorities.
-                                                            *                                                                  * Below in the chart this would be “235” as in skill line 2, 3, and 5.
-                                                               *
+                                                                                       * NOTE: Skill levels may have different priorities.
+                                                                                       *                                                                                             * Below in the chart this would be “235” as in skill line 2, 3, and 5.
+                                                                                          *
 
 Skill
 	Level 8
@@ -844,26 +902,26 @@ Passive
 	Low
 
 Buffs
-                                                               * Wish of Concentration
-                                                               * Element Enhancement
+                                                                                          * Wish of Concentration
+                                                                                          * Element Enhancement
 
-                                                               1. Option 1 (Firestorm) in macro
+                                                                                          1. Option 1 (Firestorm) in macro
 
-                                                               2. Option 2, Firestorm out of Macro
+                                                                                          2. Option 2, Firestorm out of Macro
 
-                                                               3. Click Macro and add the base skills
+                                                                                          3. Click Macro and add the base skills
 
-                                                               4. Change macro to Right Click
+                                                                                          4. Change macro to Right Click
 
-                                                               1. Buff Self 1
-                                                               2. Hold Left Click (Flame Arrow auto attack)
-                                                               3. Hold Right Click (Macro)
-                                                               4. Deploy Ground Effects (3)
-                                                               1. Wait for a pattern to start before sending these.
-                                                               5. Hellfire
-                                                               1. Press and hold Hellfire to MAX
+                                                                                          1. Buff Self 1
+                                                                                          2. Hold Left Click (Flame Arrow auto attack)
+                                                                                          3. Hold Right Click (Macro)
+                                                                                          4. Deploy Ground Effects (3)
+                                                                                          1. Wait for a pattern to start before sending these.
+                                                                                          5. Hellfire
+                                                                                          1. Press and hold Hellfire to MAX
       5a. Firestorm To Reset Hellfire (or put it in your macro)
-                                                               6. REPEAT
+                                                                                          6. REPEAT
 
 Use FROST for Stagger
 Stigma Placement
@@ -968,36 +1026,36 @@ You can clear the first 10 levels of the far left bosses (First column and spend
 
 Shugo Festival Shop
 Abyss Shop
-                                                               * Abyss Farm Siege
-                                                               * Abyss Commands
-                                                               * Nornir Commands
-                                                               * Duties
-                                                               * Abyss Corridors
-                                                               * Supply Request
+                                                                                          * Abyss Farm Siege
+                                                                                          * Abyss Commands
+                                                                                          * Nornir Commands
+                                                                                          * Duties
+                                                                                          * Abyss Corridors
+                                                                                          * Supply Request
 
 Sorc Stat Priorities, Document in Progress.
 https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=1229977754#gid=1229977754
 
-                                                               * Currently Evaluating Crit Damage caps
-                                                               * Precision Increases Accuracy by a multiplier
-                                                               * Natura = +1 Precision per pet to 3
-                                                               * 50% Crit Cap
-                                                               * Target 1700
-                                                               * 10 crit = 1%
-                                                               * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
-                                                               * Targeting 1400 for Ludra
+                                                                                          * Currently Evaluating Crit Damage caps
+                                                                                          * Precision Increases Accuracy by a multiplier
+                                                                                          * Natura = +1 Precision per pet to 3
+                                                                                          * 50% Crit Cap
+                                                                                          * Target 1700
+                                                                                          * 10 crit = 1%
+                                                                                          * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
+                                                                                          * Targeting 1400 for Ludra
 Work in progress.
 
 Templar
-                                                               1. Templar Information
-                                                               2. Templar Daevanion Board
-                                                               3. Templar Skills
-                                                               4. Templar Stigmas
-                                                               5. Templar Macro
+                                                                                          1. Templar Information
+                                                                                          2. Templar Daevanion Board
+                                                                                          3. Templar Skills
+                                                                                          4. Templar Stigmas
+                                                                                          5. Templar Macro
 
 Ariel
-                                                               * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
-                                                               * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+                                                                                          * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+                                                                                          * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
 
 Skills
 Some skill and stigma loadouts will have different results based on your stat breakpoints, always test your build before and after!
@@ -1008,9 +1066,9 @@ Flash Rampage can be used for heal (level 8) OR pushed to 16 in edge case scenar
 
 Specialties
 
-                                                               * NOTE: Skill levels may have different priorities.
-                                                               *                                                                     * Below in the chart this would be “235” as in skill line 2, 3, and 5.
-                                                                  *
+                                                                                          * NOTE: Skill levels may have different priorities.
+                                                                                          *                                                                                                * Below in the chart this would be “235” as in skill line 2, 3, and 5.
+                                                                                             *
 
 Skill
 	Level 8
@@ -1112,8 +1170,8 @@ Farm Build (Instant/Flicker Strike)
 Doom Shield 15 > Noble Armor 15 > Whatever else
 
 Stigma
-                                                                  * Nezekan’s Shield, Doom Shield, and Empyrean’s Lord are for your flex slot.
-                                                                  * You can run Noble Armor at 15 OR Doom shield at 15.  Noble armor offers a little more HP/healing and Doom shield offers a tiny bit more damage and knockdown on mobs that can be knocked down.  In S2 you will be running Doomshield as a mandatory skill.
+                                                                                             * Nezekan’s Shield, Doom Shield, and Empyrean’s Lord are for your flex slot.
+                                                                                             * You can run Noble Armor at 15 OR Doom shield at 15.  Noble armor offers a little more HP/healing and Doom shield offers a tiny bit more damage and knockdown on mobs that can be knocked down.  In S2 you will be running Doomshield as a mandatory skill.
 
 	Noble Armor
 	Shield of Protection
@@ -1230,41 +1288,41 @@ You can clear the first 10 levels of the far left bosses (First column and spend
 
 Shugo Festival Shop
 Abyss Shop
-                                                                  * Abyss Farm Siege
-                                                                  * Abyss Commands
-                                                                  * Nornir Commands
-                                                                  * Duties
-                                                                  * Abyss Corridors
-                                                                  * Supply Request
+                                                                                             * Abyss Farm Siege
+                                                                                             * Abyss Commands
+                                                                                             * Nornir Commands
+                                                                                             * Duties
+                                                                                             * Abyss Corridors
+                                                                                             * Supply Request
 
-                                                                  1. Setup Skills like below (Default)
-                                                                  1.                                                                        2. Farm Build
-                                                                     3.           IF YOU’RE LAZY MOVE THE SELF BUFF BUTTONS ON 5 INTO THE E SLOT
-                                                                        4. Click Macro and add the base skills
+                                                                                             1. Setup Skills like below (Default)
+                                                                                             1.                                                                                                   2. Farm Build
+                                                                                                3.           IF YOU’RE LAZY MOVE THE SELF BUFF BUTTONS ON 5 INTO THE E SLOT
+                                                                                                   4. Click Macro and add the base skills
 USE THIS IF YOU’RE LEVELING, TAKE OUT DEBILITATING AFTER GETTING JUDGEMENT 16.
 
 IF YOU HAVE JUDGEMENT 16 DO THIS.
 
-                                                                           5. Change macro to Right Click
+                                                                                                      5. Change macro to Right Click
 
-                                                                           1. Buff Self (5)
-                                                                           1. Noble Armor
-                                                                           2. Banner
-                                                                           2. PUNISHMENT (2) FOR DAMAGE + STAGGER (HOLD) + BUFF
-                                                                           3. Left + Right Click (Vicious Strikes + Macro)
-                                                                           4. USE POACH (1) AND SHIELD RUSH (3) FOR MOVEMENT
-                                                                           5. SHIELD OF PROTECTION (Activate to block next attack/damage source)
-                                                                           6. REPEAT
+                                                                                                      1. Buff Self (5)
+                                                                                                      1. Noble Armor
+                                                                                                      2. Banner
+                                                                                                      2. PUNISHMENT (2) FOR DAMAGE + STAGGER (HOLD) + BUFF
+                                                                                                      3. Left + Right Click (Vicious Strikes + Macro)
+                                                                                                      4. USE POACH (1) AND SHIELD RUSH (3) FOR MOVEMENT
+                                                                                                      5. SHIELD OF PROTECTION (Activate to block next attack/damage source)
+                                                                                                      6. REPEAT
 
 Targeting
 
-                                                                           *                                                                              * Auto Target on Skill use
-                                                                           *                                                                              * Turn off Floating Combat Text
-                                                                           *                                                                              * Screen Shake/Out of combat weapon
-                                                                           *                                                                              * Increase sound effects and turn down everything else for hidden cubes
-                                                                           *                                                                              * Front/Back indicator
-                                                                           *                                                                              * Nameplates off, pets off, spirits off
-                                                                           *
+                                                                                                      *                                                                                                         * Auto Target on Skill use
+                                                                                                      *                                                                                                         * Turn off Floating Combat Text
+                                                                                                      *                                                                                                         * Screen Shake/Out of combat weapon
+                                                                                                      *                                                                                                         * Increase sound effects and turn down everything else for hidden cubes
+                                                                                                      *                                                                                                         * Front/Back indicator
+                                                                                                      *                                                                                                         * Nameplates off, pets off, spirits off
+                                                                                                      *
 
 Performance (WB/PVP) Improvements
 
@@ -1278,17 +1336,8 @@ TELEPORT EFFECT COLOR, REDUCE FLASHBANG
 
 Auto Dismantle
 
-Buffs/Debuffs on top, less interface
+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
 
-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
-
-Code with third ability bar present on left
-
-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
 Builds for all classes
 https://daevaos.com/guides/classes
 
@@ -1352,6 +1401,8 @@ New Slots
 Hard Mode Sync Stones
 
 New Slot you substance morph up
+
+2026.12.16 - Adjusted Stigmas, Daeva Board, Skills, and Macro for Ranger following the Season 2 update.  Also updated the stat priorities for ranger.
 
 2026.12.08 - Adjusted Daeva board to drop some crit for damage tolerance and arrow scattershot to 14 so I could use my compass for 16 to test out stagger animation canceling during Ludra.
 

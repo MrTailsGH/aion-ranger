@@ -2,7 +2,7 @@
  "allyria": {
   "name": "Allyria — Ranger Guide",
   "link": "https://docs.google.com/document/d/1evrt_6e6WSHRT1vMem2i3O7ZlfANJbqyZoSn66IFrBo/edit",
-  "checkedAt": "2026-12-16T16:16:08.722Z",
+  "checkedAt": "2026-12-17T11:52:38.743Z",
   "authorDate": "18.09.2026",
   "error": null,
   "firstSeen": "2026-11-03T10:48:16.705Z"
@@ -10,34 +10,41 @@
  "johnpal": {
   "name": "Johnpal — Gearing Path/Guides",
   "link": "https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit",
-  "checkedAt": "2026-12-16T16:16:08.722Z",
+  "checkedAt": "2026-12-17T11:52:38.743Z",
   "error": null,
   "firstSeen": "2026-11-03T10:48:16.705Z",
-  "changedAt": "2026-12-10T21:15:10.554Z",
-  "lastAdded": 9,
-  "lastRemoved": 2,
+  "changedAt": "2026-12-17T11:52:38.743Z",
+  "lastAdded": 281,
+  "lastRemoved": 222,
   "lastSample": [
-   "FAQ:",
-   "Q: When did TW/KR get level 50?",
-   "A: Season 4",
-   "Q: When did TW/KR get level 25 Stigmas?",
-   "A: Season 4",
-   "Q: When did TW/KR get sixth Stigma?",
-   "A: Season 4",
-   "* 50% Crit Cap"
+   "Guide has been updated for NA 12/16/2026 including the combat rework.",
+   "Ranger Video (legacy) https://www.youtube.com/watch?v=otTvwv5pG1s&lc=UgxCssIrLabn67d7Q2V4AaABAg",
+   "* Please note that the starter board is missing some key nodes that you will need to fill in for your major skills.  The main objective is to take the key passives, actives, and avoid MP nodes.  Prioritize your damage over defensive passives.",
+   "* You unlock 1 board at a time and can just apply the points below as shown then move on to the next.",
+   "This includes arrow scattershot 14 from boards. (416)",
+   "Some of the decisions were made based on the stats my ranger has/does not have.  I am over the crit cap so prioritized accordingly to reach certain parts of the board.  Feel free to tweak it or use it as a starting point.",
+   "Starting Ariel board (First dungeon)",
+   "* There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started."
   ]
  },
  "johnpal-stats": {
   "name": "Johnpal — Ranger Stat Priorities",
   "link": "https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0",
-  "checkedAt": "2026-12-16T16:16:08.722Z",
+  "checkedAt": "2026-12-17T11:52:38.743Z",
   "error": null,
   "firstSeen": "2026-11-03T10:48:16.705Z",
-  "changedAt": "2026-11-06T13:10:59.189Z",
-  "lastAdded": 1,
-  "lastRemoved": 2,
+  "changedAt": "2026-12-17T11:52:38.743Z",
+  "lastAdded": 9,
+  "lastRemoved": 8,
   "lastSample": [
-   "\"\",\"Ludra CRIT DEFENSE requires 1600 CRIT and has an ACCURACY requirement of 1300-1400.\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\""
+   "\"Cogni\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Boost = Crit Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
+   "\"Fera\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Boost = Weapon Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
+   "\"Natura\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Pve Damage Boost > Multi Hit = Perfect Chance \",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
+   "\"Varian\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Front Attack % = Back Attack % >= PVE Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
+   "\"Specialty\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Double Chance > Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
+   "\"Arcana\",\"Deadshot\",\"Gale Arrow\",\"Tempest Shot\",\"Drill Dart\",\"Arrow Scattershot\",\"Burst Arrow\",\"Focused Eye\",\"Hunters Resolve\",\"\"",
+   "\"\",\"Dive Stats Focus  2 Vigor (Chalice & Parchment)  4 Punishment  (Compass, Bell, Mirror, Scales)\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"",
+   "\"Adjust between Jewelry\",\"Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe\",\"Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe\",\"Compass Punishment - Deadshot, Gale, Scattershot\",\"Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)\",\"Mirror Punishment - Focused eye > Hunters Soul > Melee fire, Conc fire\",\"Scale - Focused Eye, Hunters Resolve, Burst Arrow, Deadshot (Flat Damage Increase)\",\"\",\"\",\"\""
   ]
  }
 }

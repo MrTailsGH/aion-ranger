@@ -522,3 +522,124 @@
     * * 50% Crit Cap
        * Target 1600 (Including +300 with bow of blessing) For Ludra
 
+
+## 2026-12-17 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 281, удалено: 222. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    Guide has been updated for NA 12/16/2026 including the combat rework.
+    Ranger Video (legacy) https://www.youtube.com/watch?v=otTvwv5pG1s&lc=UgxCssIrLabn67d7Q2V4AaABAg
+    * Please note that the starter board is missing some key nodes that you will need to fill in for your major skills.  The main objective is to take the key passives, actives, and avoid MP nodes.  Prioritize your damage over defensive passives.
+    * You unlock 1 board at a time and can just apply the points below as shown then move on to the next.
+    This includes arrow scattershot 14 from boards. (416)
+    Some of the decisions were made based on the stats my ranger has/does not have.  I am over the crit cap so prioritized accordingly to reach certain parts of the board.  Feel free to tweak it or use it as a starting point.
+    Starting Ariel board (First dungeon)
+    * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+    * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+    * We’re focusing on Damage and Boss Tolerance and re-gaining tiles for more damage. 2026.11.11
+    *
+    Finished board
+       * NOTE: Skill levels may have different priorities.
+       *         * Below in the chart this would be “235” as in skill line 2, 3, and 5.
+          * Red highlights I haven’t checked/tested yet
+          * 50% Crit cap means we can run 35 at 16 and 235 (Over cap) or 135 (Mana reduction lul?)
+          * Drill Dart Skill Speed
+          * Early game you run skill speed and later you can take the heal.
+          * Early-> Game (in order)
+          * Deadshot 16
+          * Burst 16
+          * Drill 16
+          * Scattershot 16
+          * Gale Arrow 16
+          * Tempest 16
+          * Snipe 16
+          * Late Game (In Order)
+          * Deadshot 20
+          * Drill 16 -> 20 (Combat Speed dependent, heal or skill speed)
+          * Burst 16 -> 20 (Multi + Flat)
+          * Tempest 16 -> 20 (Flat damage increase to skill)
+          * Gale 16 -> 20 (Mobility)
+          * Snipe 16 -> 20 (Damage Specialty)
+          * Scattershot 16
+          * Arrow scattershot is now a key skill in the overall rotation and flow of our combat.  The below setups were mostly tested with 16 scattershot reducing mastery cooldowns.  If you’re below 16 scattershot you will still gain the benefit of element damage up, but only need to scattershot 10 time
+          * Burst Arrow - The changes below are all outlined with Burst Arrow at 16 to offer the increased duration of inspiration allowing for a longer window of arrow scattershot.
+          * Explosive Arrow - The testing below was done with 20 explosive arrow, you will still have similar experience and results with a little less uptime.
+    	135
+    	1 (Heal)
+    	35 (mobility)
+    … и ещё 241
+
+**Удалено:**
+
+    Highest Griffon 20 Explosive 15
+    Highest Explosive 20 Griffon 15 Parse
+    Ranger Video https://www.youtube.com/watch?v=otTvwv5pG1s&lc=UgxCssIrLabn67d7Q2V4AaABAg
+    1. Vaizels Authority
+       1. Vaizels Authority now only reduces its own cooldown at level 20.
+       2. The third specialty at level 15 no longer enhances Hunter’s Soul and now Enhances Hunter’s Resolve.  You will most likely want to target Hunter’s resolve over Hunter’s soul on any passive lines on your sync lines with this change.
+          1.      3.         2. Supporting Fire
+          1. +15% Damage
+          2.            3. Bow of Blessing
+             1. Cooldown Reduced from 2m to 1m.  With the +5s duration we’re looking close to 50% uptime up from 25% in our version with CDR from Vaizels.
+             2.               4. Griffon Arrow
+                1. The level 10 perk now increases the duration by an additional 10 seconds up from 5 seconds.
+                2.                  5. Mother Nature’s Breath
+                   1. Mother’s Nature embrace level 25 (5th) specialty is activated instead of a % chance.
+                   2.                     6. Explosive Arrow
+                      1. Explosive Arrow now gains additional damage while inspiration is active on level 10, 20, and in addition will reduce the cooldown of explosive arrow by 50% if sent during inspiration.
+                      2.
+                         1. Marking Shot grants Precision and perfect chance for 10% instead of 5% now.
+                         1.                           2. Snare shot will apply the slow effect to the boss for 3 seconds, this might give us cause to get the skill to 16 for the increased slow duration for a more comfortable window.
+                            1.                              3.  Burst Arrow requires a slowed target (has the debuff) and grants inspiration IF precision is present.  Inspiration is a damage increase + 20% (Specialty 4)
+                               1.                                 4. Explosive Arrow has increased damage by 175% + 20% modifier from Inspiration when inspiration is present. Which in turn grants us [ARROW SCATTERSHOT] for 3 seconds (our stagger move).  This will most likely result in us needing to get 
+                                  1.                                    5. Arrow Scattershot now increases your element Damage boost by 1 stack up to 10 stacks upon triggering.  This effect lasts for 5 seconds and will refresh its duration if you scattershot again.  There will most likely be a use-case 
+                                     1.
+                                        * Palace
+    snapshot
+    	PVE damage is reduced by 25%.
+    	Aiming arrow
+    	PVE damage is reduced by 10%.
+    	Target arrow
+    	The Precision effect adds a +20% increase to status ailment hit chance.
+    Specialization No. 1 "Increase Perfect by 5% during duration" effect is changed to "Increase Perfect by 10%" effect.
+    	awl arrow
+    	The cooldown is changed from 5 seconds to 4 seconds.
+    	The skill animation is improved to allow traps to be placed more quickly than before in place without moving.
+    	snare arrow
+    	The duration of the slow effect is changed from 5 seconds to 3 seconds.
+    	Rupture arrow
+    	PVE damage is increased by 10%.
+    Changed so that the "Sensitivity" effect is gained upon hitting while in "Precision" state.
+    "Sensitivity": Increases all elemental damage by 20% for 5 seconds
+    … и ещё 182
+
+
+## 2026-12-17 — Johnpal — Ranger Stat Priorities
+
+Добавлено строк: 9, удалено: 8. [Открыть гайд](https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0)
+
+**Добавлено:**
+
+    "Cogni","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) ","Damage Boost = Crit Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) ","Damage Tolerance","HP Increase","Acc
+    "Fera","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) ","Damage Boost = Weapon Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) ","Damage Tolerance","HP Increase","Ac
+    "Natura","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) ","Pve Damage Boost > Multi Hit = Perfect Chance ","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) ","Damage Tolerance","HP
+    "Varian","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) ","Front Attack % = Back Attack % >= PVE Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) ","Damage Tolerance"
+    "Specialty","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) ","Double Chance > Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) ","Damage Tolerance","HP Increase","Acc
+    "Arcana","Deadshot","Gale Arrow","Tempest Shot","Drill Dart","Arrow Scattershot","Burst Arrow","Focused Eye","Hunters Resolve",""
+    "","Dive Stats Focus  2 Vigor (Chalice & Parchment)  4 Punishment  (Compass, Bell, Mirror, Scales)","","","","","","","",""
+    "Adjust between Jewelry","Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe","Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe","Compass Punishment - Deadshot, Gale, Scattershot","Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)","Mirror Punishment - Focused eye > Hunter
+    "","","","","","","* You can fill whatever skill is needed for the fourth, deadshot is flat damage increase to the skill","","",""
+
+**Удалено:**
+
+    "Cogni","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus","Damage Boost = Crit Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus"
+    "Fera","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus","Damage Boost = Weapon Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus
+    "Natura","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus","Pve Damage Boost > Multi Hit = Perfect Chance ","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) > Pow
+    "Varian","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus","Front Attack % = Back Attack % >= PVE Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) >
+    "Specialty","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","HP Increase >= Boss Defense","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus","Double Chance > Damage Boost","Max Attack > Attack Bonus >= Boss Attack >= PVE Attack","Accuracy Bonus >= Crit (until cap) > Power Shard Bonus"
+    "Arcana","Deadshot","Gale Arrow","Tempest Shot","Drill Dart","Focused Eye","Hunters Resolve","","",""
+    "","DIVINE STAT FOCUS 2 VIGOR (Chalice & Parchment)  3 MAGIC  (Compass, Bell, Mirror)","","","","","","","",""
+    "Adjust between Jewelry","Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe","Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe","Compass Magic - Deadshot, Gale (Marking Shot)","Bell Magic - Hunters Resolve > Rooting Eye  (Vig Eye)","Mirror Magic - Hunters soul, Focused eye, Melee 
+
