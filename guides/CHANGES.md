@@ -643,3 +643,120 @@
     "","DIVINE STAT FOCUS 2 VIGOR (Chalice & Parchment)  3 MAGIC  (Compass, Bell, Mirror)","","","","","","","",""
     "Adjust between Jewelry","Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe","Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe","Compass Magic - Deadshot, Gale (Marking Shot)","Bell Magic - Hunters Resolve > Rooting Eye  (Vig Eye)","Mirror Magic - Hunters soul, Focused eye, Melee 
 
+
+## 2026-12-18 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 179, удалено: 145. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    2. Daevanion Board (Updated 12/16)
+    3. Skills and Specialties (Updated 12/16)
+    4. Stigma (Updated 12/16)
+    5. Macro & Rotation (Updated 12/16)
+    6. Ranger Stat Priorities(Updated 12/16)
+    Sorc (Out of date)
+    Templar  (Out of date)
+          * Chanters give 100
+          * Targeting 1400
+          * Arcana
+          * 2 Vigor + 4 Punishment (Less work, if you have a good chalice)
+          * Easier to handle if you already have a good parchment + chalice
+          * 2 Protection + 4 Punishment (You’re replacing ALL your cards including chalice)
+          * The drawback here is you’re losing 2.5% double chance and raw attack from vigor set.
+          * Cooldown Reduction  There will be some pain points in your flow that gets smoother as you get your cooldown reduction higher.  You can target more cooldown reduction to help offset some of the
+          * Arcana: (Mirror of Protection, Parchment of Protection)   3%
+          * The drawback here is you’re losing 2.5% double chance.
+          * Wings: Target Abyssal/Talisra Wings 4%
+          * Title: Empty Closet 3.5%
+          * Bracelets
+          * Ludra 1.5%
+          * Abyssal 1%
+          * Pantheon/God Stats  (In order)
+          * Wisdom (DBL CHANCE)
+          * Illusion (CDR)
+          * Destruction (ATK)
+          * Death (Crit)
+          * Justice (Perfect Chance/Defensve)
+    Testing 12/16 using Build A
+    Cooldown Reduction  There will be some pain points in your flow that gets smoother as you get your cooldown reduction higher.  You can target more cooldown reduction to help offset some of the
+          * Arcana: (Mirror of Protection, Parchment of Protection)   3%
+          * You can also sub in magic cards for this.
+          * Wings: Target Abyssal/Talisra Wings 4%
+          * Title: Empty Closet 3.5%
+          * Bracelets
+          * Illusion Stat
+          * Ludra 1.5%
+          * Abyssal 1%
+          * Pantheon
+          * Illusion Stat
+    … и ещё 139
+
+**Удалено:**
+
+    4. Stigma (Updated 11/25 to account for 5th Stigma)
+    5. Macro & Rotation (Updated 11/25 to account for 5th Stigma)
+    6. Ranger Stat Priorities
+    7. Ranger TW/KR Update 11/11/2026
+    2. Daevanion Board
+    3. Skills and Specialties
+          * Currently Evaluating Crit Damage caps
+          * Targeting 1400 for Ludra
+          * Updated stat priorities for the new scales card and punishment set.
+             1.               3. Comfort/Easier build, smoother gameplay but less damage.  This will mean you only need to focus on the cooldown of explosive arrow and keeping deadshot on cooldown. You will have a updated/faster movement of marking shot and only lose a some of damage doing this.  Howeve
+                1.                  1. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
+                   2.                     1. If you use this setup you may need to let go of your right click in your burst window when scattershot is taking priority in order to deadshot.
+                      4. Lazy Buffs in Macro, comparable damage with mostly full automation.  You will have a updated/faster movement of marking shot and only lose a tiny bit of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  You will need to focus o
+                      1.                     2.                        1. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
+                         5.                      2. Set up your Macro by clicking THE MACRO button in the top right of your skills
+                         1.
+                         2. Click each skill and select the horizontal (main row) skill
+                         3. Ceiling A  (Less Manual)
+                            1.                              4. Ceiling B (More focused, manual)
+                               1.                                 5. Comfort Build (Manual) C
+                                  1.                                    6. Lazy Macro D
+                                     1.                                       3.                                     4. Enter your settings and bind the macro key
+                                        1.
+                                           1. Buff
+                                           1. Vaizels
+                                           2. Bow of Blessing
+                                           3. Supporting Fire
+                                           2. Marking Shot
+                                           1. Marking shot must be kept up at all times, modify your interface to better track if it is not in your macro.
+                                           2. Marking shot has a movement component if you’re actively holding a direction, use it for a stamina free move.
+                                           3. Damage Cycle
+                                           1. Manually Cast Deadshot (Hold until Max)
+                                           2. Burst Arrow (If manual)
+                                           1. This skill triggers INSPIRATION.
+                                           2. In game buff tracker shows inspiration as a phoenix flying
+                                           1.                                             3. Visual representation of inspiration over your characters head.
+                                              4. There is an audio queue that sounds like - SHWINNKKKK
+                                                 3. Explosive Arrow
+                                                 1. Make sure to only send explosive arrow within the INSPIRATION window.
+                                                 1. In game buff tracker shows inspiration as a phoenix flying
+    … и ещё 105
+
+
+## 2026-12-18 — Johnpal — Ranger Stat Priorities
+
+Добавлено строк: 7, удалено: 6. [Открыть гайд](https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0)
+
+**Добавлено:**
+
+    "Ring(s)","Deadshot","Tempest Shot","Gale Arrow","Drill Dart","Burst Arrow","Might","Precision","",""
+    "Pantheon","Illusion (Cooldown%/EndPen)","Wisdom (MP Cost/Double Chance)","Destruction (Atk)","Death (Crit)","Destiny (MpInc/End%)","Life (HPInc/Regen)","","",""
+    "","Divine Stats - 2 Vigor (Chalice & Parchment)  4 Punishment  (Compass, Bell, Mirror, Scales)","<-- This will help if you have a good chalice + parchment.  You're missing out on 5 + 5 divine stats.","","","","","","",""
+    "","Divine Stats - 2 Protection (Chalice, Mirror) 4 Punishment (Parchment, Compass, Bell, Scales)","<- This will take a bit more work to replace, but will gain you 3% CDR.","","","","","","",""
+    "","Divine Stats - 2 Protection (Chalice, Parchment) 4 Punishment (Mirror, Scales, Compass, Bell)","","","","","","","",""
+    "","Running 2 piece protection you sacrifice Wisdom on your mirror to gain illusion.","","","","","","","",""
+    "Adjust between Jewelry","Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe, Focused Eye, Hunters Resolve","Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe","Compass Punishment - Deadshot, Gale, Scattershot","Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)","Mirror Pun
+
+**Удалено:**
+
+    "Ring(s)","Deadshot","Tempest Shot","Gale Arrow","Drill Dart","Might","Precision","Burst Arrow","",""
+    "","You will most likely need to settle until you get more resources on a lot of the genus rolling.","","","","","","","",""
+    "Pantheon","Illusion (Cooldown%/EndPen)","Wisdom (MP Cost/Double Chance)","Destiny (MpInc/End%)","Life (HPInc/Regen)","(Everything else)","","","",""
+    "","Dive Stats Focus  2 Vigor (Chalice & Parchment)  4 Punishment  (Compass, Bell, Mirror, Scales)","","","","","","","",""
+    "Adjust between Jewelry","Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe","Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe","Compass Punishment - Deadshot, Gale, Scattershot","Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)","Mirror Punishment - Focused eye > Hunter
+    "","Ludra CRIT DEFENSE requires 1600 CRIT and has an ACCURACY requirement of 1300-1400.","","","","","","","",""
+

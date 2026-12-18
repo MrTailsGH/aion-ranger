@@ -12,14 +12,13 @@ This is a working document and will be updated as we go.  I’ll try to keep the
 
 Ranger
 1. Ranger Information
-2. Daevanion Board
-3. Skills and Specialties
-4. Stigma (Updated 11/25 to account for 5th Stigma)
-5. Macro & Rotation (Updated 11/25 to account for 5th Stigma)
-6. Ranger Stat Priorities
-7. Ranger TW/KR Update 11/11/2026
+2. Daevanion Board (Updated 12/16)
+3. Skills and Specialties (Updated 12/16)
+4. Stigma (Updated 12/16)
+5. Macro & Rotation (Updated 12/16)
+6. Ranger Stat Priorities(Updated 12/16)
 
-Sorc
+Sorc (Out of date)
 1. Sorc Information
 2. Sorc Daevanion Board
 3. Sorc Skills and Specialties
@@ -27,7 +26,7 @@ Sorc
 5. Sorc Stigma
 6. Sorc Stat Prio
 
-Templar
+Templar  (Out of date)
 1. Templar Information
 2. Templar Daevanion Board
 3. Templar Skills
@@ -588,17 +587,50 @@ Abyss Shop
 Ranger Stat priorities and map (Note this is a working document, updating it as I go)
 https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0#gid=0
 
-      * Currently Evaluating Crit Damage caps
       * Precision Increases Accuracy by a multiplier
       * Natura = +1 Precision per pet to 3
       * 50% Crit Cap
       * Target 1700 (Including +300 with bow of blessing) For Ludra
+      * Chanters give 100
       * 10 crit = 1%
       * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
-      * Targeting 1400 for Ludra
-      * Updated stat priorities for the new scales card and punishment set.
-
+      * Targeting 1400
+      * Arcana
+      * 2 Vigor + 4 Punishment (Less work, if you have a good chalice)
+      * Easier to handle if you already have a good parchment + chalice
+      * 2 Protection + 4 Punishment (You’re replacing ALL your cards including chalice)
+      * The drawback here is you’re losing 2.5% double chance and raw attack from vigor set.
+      * Cooldown Reduction  There will be some pain points in your flow that gets smoother as you get your cooldown reduction higher.  You can target more cooldown reduction to help offset some of the
+      * Arcana: (Mirror of Protection, Parchment of Protection)   3%
+      * The drawback here is you’re losing 2.5% double chance.
+      * Wings: Target Abyssal/Talisra Wings 4%
+      * Title: Empty Closet 3.5%
+      * Bracelets
+      * Ludra 1.5%
+      * Abyssal 1%
+      * Pantheon/God Stats  (In order)
+      * Wisdom (DBL CHANCE)
+      * Illusion (CDR)
+      * Destruction (ATK)
+      * Death (Crit)
+      * Justice (Perfect Chance/Defensve)
 Macro Setup
+
+Testing 12/16 using Build A
+
+Cooldown Reduction  There will be some pain points in your flow that gets smoother as you get your cooldown reduction higher.  You can target more cooldown reduction to help offset some of the
+
+      * Arcana: (Mirror of Protection, Parchment of Protection)   3%
+      * You can also sub in magic cards for this.
+      * Wings: Target Abyssal/Talisra Wings 4%
+      * Title: Empty Closet 3.5%
+      * Bracelets
+      * Illusion Stat
+      * Ludra 1.5%
+      * Abyssal 1%
+      * Pantheon
+      * Illusion Stat
+
 Arrow scattershot is now a key skill in the overall rotation and flow of our combat.  The below setups were mostly tested with 16 scattershot reducing mastery cooldowns.  If you’re below 16 scattershot you will still gain the benefit of element damage up, but only need to scattershot 10 times to reach the ceiling of the buff any further casts due to its low damage contribution will be a potential DPS loss.  You will want to potentially move arrowscattershot from your macro to optimize this if you care
 
 Burst Arrow - The changes below are all outlined with Burst Arrow at 16 to offer the increased duration of inspiration allowing for a longer window of arrow scattershot.
@@ -608,42 +640,47 @@ Explosive Arrow - The testing below was done with 20 explosive arrow, you will s
       1. Setup your Skills like below
       1. Burst in macro, ceiling build 1.  Manual cast of buffs, marking shot, deadshot, hitting explosive arrow when inspiration sound/visual appear.  You will have 1 window every 4th cycle where you will hold explosive shot and not send it during the inspiration window due to cooldown misalignment.  The downside of build D vs build A would be if the boss is leaving soon/left and you just sent your buff you have less control of when that happens.
       1.            2.  Ceiling build 2, more control burst not in macro. Need to focus on marking shot manual cast.  You will have windows where you need to cast when the buff is less than 5 seconds before your burst arrow + explosive window.  Your scattershot will mess with your ability to cast deadshot during your burst window.  You will want to potentially let go of your right click for a brief moment to start the deadshot cast.  You do not want to waste a cast during your inspiration window.  Buffs > Mark > Deadshot on cooldown, burst + explosive, while holding macro.  You may also want to run 3 and 5 as specialties over 4 and 5 for comfort in fights.
-         1.               3. Comfort/Easier build, smoother gameplay but less damage.  This will mean you only need to focus on the cooldown of explosive arrow and keeping deadshot on cooldown. You will have a updated/faster movement of marking shot and only lose a some of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  Buffs >  Deadshot on cooldown, explosive on INSPIRATION, while holding macro.
-            1.                  1. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
-               2.                     1. If you use this setup you may need to let go of your right click in your burst window when scattershot is taking priority in order to deadshot.
-                  4. Lazy Buffs in Macro, comparable damage with mostly full automation.  You will have a updated/faster movement of marking shot and only lose a tiny bit of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  You will need to focus on every time the sound queue or visual happens for your inspiration pops. Prioritize hitting your deadshot and explosive arrow on cooldown.  Do not send explosive arrow if inspiration is not up.
-                  1.                     2.                        1. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
+         1.            2. Option 2, Splitting out skills on 2 buttons for visibility
+            1.                  3. Comfort/Easier build, smoother gameplay but less damage.  This will mean you only need to focus on the cooldown of explosive arrow and keeping deadshot on cooldown. You will have a updated/faster movement of marking shot and only lose a some of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  Buffs >  Deadshot on cooldown, explosive on INSPIRATION, while holding macro.
+               1.                  2. Option 2, scattershot prio
+                  1.                     2. Don’t want to hold deadshot with skill queue?  This will allow better priority if you have higher ping.
+                     3.                           1. If you use this setup you may need to let go of your right click in your burst window when scattershot is taking priority in order to deadshot.
+                        4. Lazy Buffs in Macro, comparable damage with mostly full automation.  You will have a updated/faster movement of marking shot and only lose a tiny bit of damage doing this.  However, if you’re strafing or moving your character could dash out of position.  You will need to focus on every time the sound queue or visual happens for your inspiration pops. Prioritize hitting your deadshot and explosive arrow on cooldown.  Do not send explosive arrow if inspiration is not up.
+                        1.                           2. Option 2
+                           1. Move Marking shot out of the macro
+                           3. Option 3
+                           1. Move Scattershot to where marking shot is after moving out Marking shot.
 
-                     5.                      2. Set up your Macro by clicking THE MACRO button in the top right of your skills
-                     1.
-                     2. Click each skill and select the horizontal (main row) skill
-                     3. Ceiling A  (Less Manual)
-                        1.                              4. Ceiling B (More focused, manual)
-                           1.                                 5. Comfort Build (Manual) C
-                              1.                                    6. Lazy Macro D
-                                 1.                                       3.                                     4. Enter your settings and bind the macro key
-                                    1.
+                           5.                            2. Set up your Macro by clicking THE MACRO button in the top right of your skills
+                           1.
+                           2. Click each skill and select the horizontal (main row) skill
+                           3. Ceiling A  (Less Manual)
+                              1.                                    4. Ceiling B (More focused, manual)
+                                 1.                                       5. Comfort Build (Manual) C
+                                    1.                                          6. Lazy Macro D
+                                       1.                                             3.                                           4. Enter your settings and bind the macro key
+                                          1.
 
 Rotation
-                                       1. Buff
-                                       1. Vaizels
-                                       2. Bow of Blessing
-                                       3. Supporting Fire
-                                       2. Marking Shot
-                                       1. Marking shot must be kept up at all times, modify your interface to better track if it is not in your macro.
-                                       2. Marking shot has a movement component if you’re actively holding a direction, use it for a stamina free move.
-                                       3. Damage Cycle
-                                       1. Manually Cast Deadshot (Hold until Max)
-                                       2. Burst Arrow (If manual)
-                                       1. This skill triggers INSPIRATION.
-                                       2. In game buff tracker shows inspiration as a phoenix flying
-                                       1.                                             3. Visual representation of inspiration over your characters head.
-                                          4. There is an audio queue that sounds like - SHWINNKKKK
-                                             3. Explosive Arrow
-                                             1. Make sure to only send explosive arrow within the INSPIRATION window.
-                                             1. In game buff tracker shows inspiration as a phoenix flying
-                                             1.                                                   2. Visual representation of inspiration over your characters head.
-                                                3. There is an audio queue that sounds like - SHWINNKKKK
+                                             1. Buff
+                                             1. Vaizels
+                                             2. Bow of Blessing
+                                             3. Supporting Fire
+                                             2. Marking Shot
+                                             1. Marking shot must be kept up at all times, modify your interface to better track if it is not in your macro.
+                                             2. Marking shot has a movement component if you’re actively holding a direction, use it for a stamina free move.
+                                             3. Damage Cycle
+                                             1. Manually Cast Deadshot (Hold until Max)
+                                             2. Burst Arrow (If manual)
+                                             1. This skill triggers INSPIRATION.
+                                             2. In game buff tracker shows inspiration as a phoenix flying
+                                             1.                                                   3. Visual representation of inspiration over your characters head.
+                                                4. There is an audio queue that sounds like - SHWINNKKKK
+                                                   3. Explosive Arrow
+                                                   1. Make sure to only send explosive arrow within the INSPIRATION window.
+                                                   1. In game buff tracker shows inspiration as a phoenix flying
+                                                   1.                                                         2. Visual representation of inspiration over your characters head.
+                                                      3. There is an audio queue that sounds like - SHWINNKKKK
 
 Why do you have drill dart/tempest twice?
 At level 16 you can have two charges of it, it is also tied to your mana “dump” tempest shot which will use itself twice through the cycle of the macro.  You will gain about 10% more tempest shots/scatters during the window over the course of a fight.
@@ -713,29 +750,29 @@ A Protective Shield equal to 30% of HP for 30s will be added to the base effect.
 The combat rework is changing the overall flow of combat, I’m drafting up an outline as I test through the changes.
 
 Stigma Changes
-                                                   1. Vaizels Authority
-                                                   1. Vaizels Authority now only reduces its own cooldown at level 20.
-                                                   2. The third specialty at level 15 no longer enhances Hunter’s Soul and now Enhances Hunter’s Resolve.  You will most likely want to target Hunter’s resolve over Hunter’s soul on any passive lines on your sync lines with this change.
-                                                   1.                                                         3.                                                            2. Supporting Fire
-                                                         1. +15% Damage
-                                                         2.                                                               3. Bow of Blessing
-                                                            1. Cooldown Reduced from 2m to 1m.  With the +5s duration we’re looking close to 50% uptime up from 25% in our version with CDR from Vaizels.
-                                                            2.                                                                  4. Griffon Arrow
-                                                               1. The level 10 perk now increases the duration by an additional 10 seconds up from 5 seconds.
-                                                               2.                                                                     5. Mother Nature’s Breath
-                                                                  1. Mother’s Nature embrace level 25 (5th) specialty is activated instead of a % chance.
-                                                                  2.                                                                        6. Explosive Arrow
-                                                                     1. Explosive Arrow now gains additional damage while inspiration is active on level 10, 20, and in addition will reduce the cooldown of explosive arrow by 50% if sent during inspiration.
-                                                                     2.
+                                                         1. Vaizels Authority
+                                                         1. Vaizels Authority now only reduces its own cooldown at level 20.
+                                                         2. The third specialty at level 15 no longer enhances Hunter’s Soul and now Enhances Hunter’s Resolve.  You will most likely want to target Hunter’s resolve over Hunter’s soul on any passive lines on your sync lines with this change.
+                                                         1.                                                               3.                                                                  2. Supporting Fire
+                                                               1. +15% Damage
+                                                               2.                                                                     3. Bow of Blessing
+                                                                  1. Cooldown Reduced from 2m to 1m.  With the +5s duration we’re looking close to 50% uptime up from 25% in our version with CDR from Vaizels.
+                                                                  2.                                                                        4. Griffon Arrow
+                                                                     1. The level 10 perk now increases the duration by an additional 10 seconds up from 5 seconds.
+                                                                     2.                                                                           5. Mother Nature’s Breath
+                                                                        1. Mother’s Nature embrace level 25 (5th) specialty is activated instead of a % chance.
+                                                                        2.                                                                              6. Explosive Arrow
+                                                                           1. Explosive Arrow now gains additional damage while inspiration is active on level 10, 20, and in addition will reduce the cooldown of explosive arrow by 50% if sent during inspiration.
+                                                                           2.
 
 Combat Flow and Skills
 Precision -> Snare Shot -> Burst Arrow -> Explosive Arrow
-                                                                        1. Marking Shot grants Precision and perfect chance for 10% instead of 5% now.
-                                                                        1.                                                                              2. Snare shot will apply the slow effect to the boss for 3 seconds, this might give us cause to get the skill to 16 for the increased slow duration for a more comfortable window.
-                                                                           1.                                                                                 3.  Burst Arrow requires a slowed target (has the debuff) and grants inspiration IF precision is present.  Inspiration is a damage increase + 20% (Specialty 4)
-                                                                              1.                                                                                    4. Explosive Arrow has increased damage by 175% + 20% modifier from Inspiration when inspiration is present. Which in turn grants us [ARROW SCATTERSHOT] for 3 seconds (our stagger move).  This will most likely result in us needing to get Arrow Scattershot to 16 for the MASTERY reduction to allow for smooth rotation.
-                                                                                 1.                                                                                       5. Arrow Scattershot now increases your element Damage boost by 1 stack up to 10 stacks upon triggering.  This effect lasts for 5 seconds and will refresh its duration if you scattershot again.  There will most likely be a use-case for the 16 specialty here to allow for cooldown reduction on masteries to sync up the new “burst” rotation.
-                                                                                    1.
+                                                                              1. Marking Shot grants Precision and perfect chance for 10% instead of 5% now.
+                                                                              1.                                                                                    2. Snare shot will apply the slow effect to the boss for 3 seconds, this might give us cause to get the skill to 16 for the increased slow duration for a more comfortable window.
+                                                                                 1.                                                                                       3.  Burst Arrow requires a slowed target (has the debuff) and grants inspiration IF precision is present.  Inspiration is a damage increase + 20% (Specialty 4)
+                                                                                    1.                                                                                          4. Explosive Arrow has increased damage by 175% + 20% modifier from Inspiration when inspiration is present. Which in turn grants us [ARROW SCATTERSHOT] for 3 seconds (our stagger move).  This will most likely result in us needing to get Arrow Scattershot to 16 for the MASTERY reduction to allow for smooth rotation.
+                                                                                       1.                                                                                             5. Arrow Scattershot now increases your element Damage boost by 1 stack up to 10 stacks upon triggering.  This effect lasts for 5 seconds and will refresh its duration if you scattershot again.  There will most likely be a use-case for the 16 specialty here to allow for cooldown reduction on masteries to sync up the new “burst” rotation.
+                                                                                          1.
 
 Cooldown Issues
 We’re breaking apart our skills here to facilitate the new change.  Marking shot by itself is removed from the equation since we can have 100% uptime.  Pre scattershot seems clunky in initial testing.
@@ -773,16 +810,16 @@ Video guide
 https://youtu.be/jYVsMQpsavs?si=af51fJnouSCfGiRl
 
 Sorc
-                                                                                       1. Sorc Information
-                                                                                       2. Sorc Daevanion Board
-                                                                                       3. Sorc Skills and Specialties
-                                                                                       4. Sorc Macro & Rotation
-                                                                                       5. Sorc Stigma
-                                                                                       6. Sorc Stat Prio
+                                                                                             1. Sorc Information
+                                                                                             2. Sorc Daevanion Board
+                                                                                             3. Sorc Skills and Specialties
+                                                                                             4. Sorc Macro & Rotation
+                                                                                             5. Sorc Stigma
+                                                                                             6. Sorc Stat Prio
 
 Ariel
-                                                                                       * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
-                                                                                       * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+                                                                                             * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+                                                                                             * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
 
 Skills
 Some skill and stigma loadouts will have different results based on your stat breakpoints, always test your build before and after!
@@ -790,10 +827,10 @@ Some skill and stigma loadouts will have different results based on your stat br
 For which skill to level use the priorities listed below.
 
 Ice Chain is used early to mid game in your macro for a DPS increase until you reach 16 on a few skills AND CDR/CS breakpoints.  You can also put this in your macro for better AOE/Leveling early game.  It can still be a DPS increase even after reaching the breakpoints.  TEST YOUR SKILLS!
-                                                                                       * Wish
-                                                                                       * Hellfire
-                                                                                       * Blaze
-                                                                                       * Flame Arrow
+                                                                                             * Wish
+                                                                                             * Hellfire
+                                                                                             * Blaze
+                                                                                             * Flame Arrow
 
 After some testing (samples below) Blaze 16, Flame 16, Wish 16 is where I found the breakpoint with 8.8% CDR to where I could take Ice Chain out, but since it is break even or slightly ahead I’m leaving it in for now for better farming and corridors.
 
@@ -803,9 +840,9 @@ Flame Scattershot can be used for heal (level 8) OR pushed to 16 in edge case sc
 
 Specialties
 
-                                                                                       * NOTE: Skill levels may have different priorities.
-                                                                                       *                                                                                             * Below in the chart this would be “235” as in skill line 2, 3, and 5.
-                                                                                          *
+                                                                                             * NOTE: Skill levels may have different priorities.
+                                                                                             *                                                                                                   * Below in the chart this would be “235” as in skill line 2, 3, and 5.
+                                                                                                *
 
 Skill
 	Level 8
@@ -902,26 +939,26 @@ Passive
 	Low
 
 Buffs
-                                                                                          * Wish of Concentration
-                                                                                          * Element Enhancement
+                                                                                                * Wish of Concentration
+                                                                                                * Element Enhancement
 
-                                                                                          1. Option 1 (Firestorm) in macro
+                                                                                                1. Option 1 (Firestorm) in macro
 
-                                                                                          2. Option 2, Firestorm out of Macro
+                                                                                                2. Option 2, Firestorm out of Macro
 
-                                                                                          3. Click Macro and add the base skills
+                                                                                                3. Click Macro and add the base skills
 
-                                                                                          4. Change macro to Right Click
+                                                                                                4. Change macro to Right Click
 
-                                                                                          1. Buff Self 1
-                                                                                          2. Hold Left Click (Flame Arrow auto attack)
-                                                                                          3. Hold Right Click (Macro)
-                                                                                          4. Deploy Ground Effects (3)
-                                                                                          1. Wait for a pattern to start before sending these.
-                                                                                          5. Hellfire
-                                                                                          1. Press and hold Hellfire to MAX
+                                                                                                1. Buff Self 1
+                                                                                                2. Hold Left Click (Flame Arrow auto attack)
+                                                                                                3. Hold Right Click (Macro)
+                                                                                                4. Deploy Ground Effects (3)
+                                                                                                1. Wait for a pattern to start before sending these.
+                                                                                                5. Hellfire
+                                                                                                1. Press and hold Hellfire to MAX
       5a. Firestorm To Reset Hellfire (or put it in your macro)
-                                                                                          6. REPEAT
+                                                                                                6. REPEAT
 
 Use FROST for Stagger
 Stigma Placement
@@ -1026,36 +1063,36 @@ You can clear the first 10 levels of the far left bosses (First column and spend
 
 Shugo Festival Shop
 Abyss Shop
-                                                                                          * Abyss Farm Siege
-                                                                                          * Abyss Commands
-                                                                                          * Nornir Commands
-                                                                                          * Duties
-                                                                                          * Abyss Corridors
-                                                                                          * Supply Request
+                                                                                                * Abyss Farm Siege
+                                                                                                * Abyss Commands
+                                                                                                * Nornir Commands
+                                                                                                * Duties
+                                                                                                * Abyss Corridors
+                                                                                                * Supply Request
 
 Sorc Stat Priorities, Document in Progress.
 https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=1229977754#gid=1229977754
 
-                                                                                          * Currently Evaluating Crit Damage caps
-                                                                                          * Precision Increases Accuracy by a multiplier
-                                                                                          * Natura = +1 Precision per pet to 3
-                                                                                          * 50% Crit Cap
-                                                                                          * Target 1700
-                                                                                          * 10 crit = 1%
-                                                                                          * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
-                                                                                          * Targeting 1400 for Ludra
+                                                                                                * Currently Evaluating Crit Damage caps
+                                                                                                * Precision Increases Accuracy by a multiplier
+                                                                                                * Natura = +1 Precision per pet to 3
+                                                                                                * 50% Crit Cap
+                                                                                                * Target 1700
+                                                                                                * 10 crit = 1%
+                                                                                                * PVE Accuracy is additive after the final accuracy product from Precision + Base Accuracy
+                                                                                                * Targeting 1400 for Ludra
 Work in progress.
 
 Templar
-                                                                                          1. Templar Information
-                                                                                          2. Templar Daevanion Board
-                                                                                          3. Templar Skills
-                                                                                          4. Templar Stigmas
-                                                                                          5. Templar Macro
+                                                                                                1. Templar Information
+                                                                                                2. Templar Daevanion Board
+                                                                                                3. Templar Skills
+                                                                                                4. Templar Stigmas
+                                                                                                5. Templar Macro
 
 Ariel
-                                                                                          * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
-                                                                                          * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+                                                                                                * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+                                                                                                * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
 
 Skills
 Some skill and stigma loadouts will have different results based on your stat breakpoints, always test your build before and after!
@@ -1066,9 +1103,9 @@ Flash Rampage can be used for heal (level 8) OR pushed to 16 in edge case scenar
 
 Specialties
 
-                                                                                          * NOTE: Skill levels may have different priorities.
-                                                                                          *                                                                                                * Below in the chart this would be “235” as in skill line 2, 3, and 5.
-                                                                                             *
+                                                                                                * NOTE: Skill levels may have different priorities.
+                                                                                                *                                                                                                      * Below in the chart this would be “235” as in skill line 2, 3, and 5.
+                                                                                                   *
 
 Skill
 	Level 8
@@ -1170,8 +1207,8 @@ Farm Build (Instant/Flicker Strike)
 Doom Shield 15 > Noble Armor 15 > Whatever else
 
 Stigma
-                                                                                             * Nezekan’s Shield, Doom Shield, and Empyrean’s Lord are for your flex slot.
-                                                                                             * You can run Noble Armor at 15 OR Doom shield at 15.  Noble armor offers a little more HP/healing and Doom shield offers a tiny bit more damage and knockdown on mobs that can be knocked down.  In S2 you will be running Doomshield as a mandatory skill.
+                                                                                                   * Nezekan’s Shield, Doom Shield, and Empyrean’s Lord are for your flex slot.
+                                                                                                   * You can run Noble Armor at 15 OR Doom shield at 15.  Noble armor offers a little more HP/healing and Doom shield offers a tiny bit more damage and knockdown on mobs that can be knocked down.  In S2 you will be running Doomshield as a mandatory skill.
 
 	Noble Armor
 	Shield of Protection
@@ -1288,41 +1325,41 @@ You can clear the first 10 levels of the far left bosses (First column and spend
 
 Shugo Festival Shop
 Abyss Shop
-                                                                                             * Abyss Farm Siege
-                                                                                             * Abyss Commands
-                                                                                             * Nornir Commands
-                                                                                             * Duties
-                                                                                             * Abyss Corridors
-                                                                                             * Supply Request
+                                                                                                   * Abyss Farm Siege
+                                                                                                   * Abyss Commands
+                                                                                                   * Nornir Commands
+                                                                                                   * Duties
+                                                                                                   * Abyss Corridors
+                                                                                                   * Supply Request
 
-                                                                                             1. Setup Skills like below (Default)
-                                                                                             1.                                                                                                   2. Farm Build
-                                                                                                3.           IF YOU’RE LAZY MOVE THE SELF BUFF BUTTONS ON 5 INTO THE E SLOT
-                                                                                                   4. Click Macro and add the base skills
+                                                                                                   1. Setup Skills like below (Default)
+                                                                                                   1.                                                                                                         2. Farm Build
+                                                                                                      3.           IF YOU’RE LAZY MOVE THE SELF BUFF BUTTONS ON 5 INTO THE E SLOT
+                                                                                                         4. Click Macro and add the base skills
 USE THIS IF YOU’RE LEVELING, TAKE OUT DEBILITATING AFTER GETTING JUDGEMENT 16.
 
 IF YOU HAVE JUDGEMENT 16 DO THIS.
 
-                                                                                                      5. Change macro to Right Click
+                                                                                                            5. Change macro to Right Click
 
-                                                                                                      1. Buff Self (5)
-                                                                                                      1. Noble Armor
-                                                                                                      2. Banner
-                                                                                                      2. PUNISHMENT (2) FOR DAMAGE + STAGGER (HOLD) + BUFF
-                                                                                                      3. Left + Right Click (Vicious Strikes + Macro)
-                                                                                                      4. USE POACH (1) AND SHIELD RUSH (3) FOR MOVEMENT
-                                                                                                      5. SHIELD OF PROTECTION (Activate to block next attack/damage source)
-                                                                                                      6. REPEAT
+                                                                                                            1. Buff Self (5)
+                                                                                                            1. Noble Armor
+                                                                                                            2. Banner
+                                                                                                            2. PUNISHMENT (2) FOR DAMAGE + STAGGER (HOLD) + BUFF
+                                                                                                            3. Left + Right Click (Vicious Strikes + Macro)
+                                                                                                            4. USE POACH (1) AND SHIELD RUSH (3) FOR MOVEMENT
+                                                                                                            5. SHIELD OF PROTECTION (Activate to block next attack/damage source)
+                                                                                                            6. REPEAT
 
 Targeting
 
-                                                                                                      *                                                                                                         * Auto Target on Skill use
-                                                                                                      *                                                                                                         * Turn off Floating Combat Text
-                                                                                                      *                                                                                                         * Screen Shake/Out of combat weapon
-                                                                                                      *                                                                                                         * Increase sound effects and turn down everything else for hidden cubes
-                                                                                                      *                                                                                                         * Front/Back indicator
-                                                                                                      *                                                                                                         * Nameplates off, pets off, spirits off
-                                                                                                      *
+                                                                                                            *                                                                                                               * Auto Target on Skill use
+                                                                                                            *                                                                                                               * Turn off Floating Combat Text
+                                                                                                            *                                                                                                               * Screen Shake/Out of combat weapon
+                                                                                                            *                                                                                                               * Increase sound effects and turn down everything else for hidden cubes
+                                                                                                            *                                                                                                               * Front/Back indicator
+                                                                                                            *                                                                                                               * Nameplates off, pets off, spirits off
+                                                                                                            *
 
 Performance (WB/PVP) Improvements
 

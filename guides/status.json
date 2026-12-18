@@ -2,7 +2,7 @@
  "allyria": {
   "name": "Allyria — Ranger Guide",
   "link": "https://docs.google.com/document/d/1evrt_6e6WSHRT1vMem2i3O7ZlfANJbqyZoSn66IFrBo/edit",
-  "checkedAt": "2026-12-17T11:52:38.743Z",
+  "checkedAt": "2026-12-18T11:33:49.764Z",
   "authorDate": "18.09.2026",
   "error": null,
   "firstSeen": "2026-11-03T10:48:16.705Z"
@@ -10,41 +10,40 @@
  "johnpal": {
   "name": "Johnpal — Gearing Path/Guides",
   "link": "https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit",
-  "checkedAt": "2026-12-17T11:52:38.743Z",
+  "checkedAt": "2026-12-18T11:33:49.764Z",
   "error": null,
   "firstSeen": "2026-11-03T10:48:16.705Z",
-  "changedAt": "2026-12-17T11:52:38.743Z",
-  "lastAdded": 281,
-  "lastRemoved": 222,
+  "changedAt": "2026-12-18T11:33:49.764Z",
+  "lastAdded": 179,
+  "lastRemoved": 145,
   "lastSample": [
-   "Guide has been updated for NA 12/16/2026 including the combat rework.",
-   "Ranger Video (legacy) https://www.youtube.com/watch?v=otTvwv5pG1s&lc=UgxCssIrLabn67d7Q2V4AaABAg",
-   "* Please note that the starter board is missing some key nodes that you will need to fill in for your major skills.  The main objective is to take the key passives, actives, and avoid MP nodes.  Prioritize your damage over defensive passives.",
-   "* You unlock 1 board at a time and can just apply the points below as shown then move on to the next.",
-   "This includes arrow scattershot 14 from boards. (416)",
-   "Some of the decisions were made based on the stats my ranger has/does not have.  I am over the crit cap so prioritized accordingly to reach certain parts of the board.  Feel free to tweak it or use it as a starting point.",
-   "Starting Ariel board (First dungeon)",
-   "* There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started."
+   "2. Daevanion Board (Updated 12/16)",
+   "3. Skills and Specialties (Updated 12/16)",
+   "4. Stigma (Updated 12/16)",
+   "5. Macro & Rotation (Updated 12/16)",
+   "6. Ranger Stat Priorities(Updated 12/16)",
+   "Sorc (Out of date)",
+   "Templar  (Out of date)",
+   "      * Chanters give 100"
   ]
  },
  "johnpal-stats": {
   "name": "Johnpal — Ranger Stat Priorities",
   "link": "https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0",
-  "checkedAt": "2026-12-17T11:52:38.743Z",
+  "checkedAt": "2026-12-18T11:33:49.764Z",
   "error": null,
   "firstSeen": "2026-11-03T10:48:16.705Z",
-  "changedAt": "2026-12-17T11:52:38.743Z",
-  "lastAdded": 9,
-  "lastRemoved": 8,
+  "changedAt": "2026-12-18T11:33:49.764Z",
+  "lastAdded": 7,
+  "lastRemoved": 6,
   "lastSample": [
-   "\"Cogni\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Boost = Crit Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
-   "\"Fera\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Boost = Weapon Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
-   "\"Natura\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Pve Damage Boost > Multi Hit = Perfect Chance \",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
-   "\"Varian\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Front Attack % = Back Attack % >= PVE Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
-   "\"Specialty\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"HP Increase >= Boss Defense\",\"Accuracy Bonus >= Crit (until cap) \",\"Double Chance > Damage Boost\",\"Max Attack > Attack Bonus >= Boss Attack >= PVE Attack\",\"Accuracy Bonus >= Crit (until cap) \",\"Damage Tolerance\",\"HP Increase\",\"Accuracy Bonus >= Crit (until cap) \"",
-   "\"Arcana\",\"Deadshot\",\"Gale Arrow\",\"Tempest Shot\",\"Drill Dart\",\"Arrow Scattershot\",\"Burst Arrow\",\"Focused Eye\",\"Hunters Resolve\",\"\"",
-   "\"\",\"Dive Stats Focus  2 Vigor (Chalice & Parchment)  4 Punishment  (Compass, Bell, Mirror, Scales)\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"",
-   "\"Adjust between Jewelry\",\"Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe\",\"Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe\",\"Compass Punishment - Deadshot, Gale, Scattershot\",\"Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)\",\"Mirror Punishment - Focused eye > Hunters Soul > Melee fire, Conc fire\",\"Scale - Focused Eye, Hunters Resolve, Burst Arrow, Deadshot (Flat Damage Increase)\",\"\",\"\",\"\""
+   "\"Ring(s)\",\"Deadshot\",\"Tempest Shot\",\"Gale Arrow\",\"Drill Dart\",\"Burst Arrow\",\"Might\",\"Precision\",\"\",\"\"",
+   "\"Pantheon\",\"Illusion (Cooldown%/EndPen)\",\"Wisdom (MP Cost/Double Chance)\",\"Destruction (Atk)\",\"Death (Crit)\",\"Destiny (MpInc/End%)\",\"Life (HPInc/Regen)\",\"\",\"\",\"\"",
+   "\"\",\"Divine Stats - 2 Vigor (Chalice & Parchment)  4 Punishment  (Compass, Bell, Mirror, Scales)\",\"<-- This will help if you have a good chalice + parchment.  You're missing out on 5 + 5 divine stats.\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"",
+   "\"\",\"Divine Stats - 2 Protection (Chalice, Mirror) 4 Punishment (Parchment, Compass, Bell, Scales)\",\"<- This will take a bit more work to replace, but will gain you 3% CDR.\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"",
+   "\"\",\"Divine Stats - 2 Protection (Chalice, Parchment) 4 Punishment (Mirror, Scales, Compass, Bell)\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"",
+   "\"\",\"Running 2 piece protection you sacrifice Wisdom on your mirror to gain illusion.\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"",
+   "\"Adjust between Jewelry\",\"Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe, Focused Eye, Hunters Resolve\",\"Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe\",\"Compass Punishment - Deadshot, Gale, Scattershot\",\"Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)\",\"Mirror Punishment - Focused eye > Hunters Soul > Melee fire, Conc fire\",\"Scale - Focused Eye, Hunters Resolve, Burst Arrow, Deadshot (Flat Damage Increase)\",\"\",\"\",\"\""
   ]
  }
 }
