@@ -760,3 +760,30 @@
     "Adjust between Jewelry","Chalice Vigor -  Deadshot, Drill, Gale, Tempest, Snipe","Parchment Vigor - Drill Dart, Burst Arrow, Tempest Shot, Snipe","Compass Punishment - Deadshot, Gale, Scattershot","Bell Punishment - Hunters Resolve > Rooting Eye  (Vig Eye)","Mirror Punishment - Focused eye > Hunter
     "","Ludra CRIT DEFENSE requires 1600 CRIT and has an ACCURACY requirement of 1300-1400.","","","","","","","",""
 
+
+## 2026-12-23 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 8, удалено: 8. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    Nightmare Shop
+    Sub Shop
+    	10
+    	10
+    	10
+    	15
+    	10
+    	15
+
+**Удалено:**
+
+    Why Explosive Arrow over Griffon Early Game?
+    They do the same damage early, but you can reduce the cooldown of explosive arrow by 15s at rank 1. We swap to Griffon at 15 which has dot damage which helps proc other effects.
+    	1
+    	5
+    	5
+    	5
+    	20
+    	20
+

@@ -497,41 +497,41 @@ Explosive Arrow
 
 	5
 	115 Stigma
-	20
-	10
-	10
-	5
-	5
-	121 Stigma
-	20
-	5
-	5
 	15
-	1
+	10
+	10
+	10
+	15
+	121 Stigma
+	15
+	10
+	10
+	10
+	15
 	165 Stigma
 	20
 	10
 	15
-	15
 	5
+	15
 	185 Stigma
 	20
-	15
-	15
-	15
 	5
+	15
+	15
+	15
 	225 Stigma
 	20
-	20
-	15
+	5
 	15
 	5
+	20
 	265 Stigma
 	20
-	20
+	5
 	20
 	15
-	5
+	20
 	305 Stigma
 	20
 	20
@@ -548,8 +548,8 @@ Explosive Arrow
 	20
 	20
 	20
-	20
 	10
+	20
 	335 Stigma
 	20
 	20
@@ -569,9 +569,6 @@ Explosive Arrow
 	20
 	20
 
-Why Explosive Arrow over Griffon Early Game?
-They do the same damage early, but you can reduce the cooldown of explosive arrow by 15s at rank 1. We swap to Griffon at 15 which has dot damage which helps proc other effects.
-
 Where do I get more stigma points?
 Nightmare Dungeon Shop
 You can clear the first 10 levels of the far left bosses (First column and spend on Daevanion crystals and stigma shards.  After that you should hold for the statue after Zikel.
@@ -584,6 +581,8 @@ Abyss Shop
       * Duties
       * Abyss Corridors
       * Supply Request
+Nightmare Shop
+Sub Shop
 Ranger Stat priorities and map (Note this is a working document, updating it as I go)
 https://docs.google.com/spreadsheets/d/1KrSNUdm1zDVKpYTbJ1bkWMFKg0Q2gdD5BA8z7dIie6U/edit?gid=0#gid=0
 
