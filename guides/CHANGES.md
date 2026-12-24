@@ -787,3 +787,56 @@
     	20
     	20
 
+
+## 2026-12-24 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 32, удалено: 10. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    4. Stigma (Updated 12/23)
+    Guide has been updated for NA 12/23/2026 including the combat rework and 6th Stigma options.
+    Ranger Video (Updated with new information and new macro/rotation for combat rework)
+    https://www.youtube.com/watch?v=EJgpfWyZ3yc
+    Ludra Spread
+    Daevanion Board Marchutan (WIP)
+    45/45
+    6th Stigma Adjustments*
+    New 6th Stigma if you have all your points you can take it to 10 (PICK ONE)
+    Assault smite offers a 20% attack power increase for 5 seconds of your base which will allow for a bigger opener, but has a clunky dive at the target.  Less than a percent of your damage contribution from the skill, but scales your other damage.
+    Arrow Storm offers stagger in your build and can be used in or out of the macro, less than a percent of your damage contribution.
+    Mother’s nature This offers a little bit of a heal on hit/absorb and an additional 20% damage tolerance.  You can use this for prog or if you’re not comfortable in dungeons/raids.
+    Ambush Kick Short range re-position to the back of the boss.
+    	Arrow Storm
+    	Mother’s Nature
+    	12
+    	390
+    Testing 12/23 Build A with Assault Smite
+    Changes for 6th Stigma
+    In the below setups you can either place the added 6th stigma to the top of the buff stack or on the bar based on what you pick and usability.
+    	Ambush Kick
+    	Assault Smite
+    	10
+    	10
+    	15
+    	15
+    	10
+    	15
+    When copying the HUD code you may want to make sure there’s no white space or carriage return at the end of the code otherwise it won’t work.
+    Ranger HUD
+    SY1+kV6ldJgH5h/8QIpEsQeKUpwvoVzWV8cL4QeSc5ss03ObLNVSnC+hXNRBwQqzH6V0mF6ldJgsijDBZvwf/U73PP5W2z3wVdwX/kuKRJwvoXfqKKJ3mCyKKvBCikSxB+Yu0nHJEvp66hHiVusf4VHBEf8HhHObLKF3s23pXKsFmlKcL6F3mAf+P7MfiE+9KKJ3mCyKNt4Hkl6lC5FHqBKeUpwvoXeYB/4xsx+ITaEThkilEoRzmyyhd7N2wQT0B5JeygWYUrEViCO9KKJ3mCyKNvhBzVyrBc4f/VbNUpwv
+    2026.12.23 - Added in 6th Stigma Options.
+
+**Удалено:**
+
+    4. Stigma (Updated 12/16)
+    Q: When did TW/KR get sixth Stigma?
+    A: Season 4
+    Guide has been updated for NA 12/16/2026 including the combat rework.
+    Ranger
+    	5
+    	305 Stigma
+    	5
+    	20
+    TIp+kV6ldJgH5h/8QIpEsQeKUpwvoVzWV8cL4QeSc5ss03ObLNVSnC+hXNRBwQqzH6V0mF6ldJgsijDBZvwf/U73PP5W2z3wVdwX/kuKRJwvoXfqKKJ3mCyKKvBCikSxB+Yu0nHJEvp66hHiVusf4VHBEf8HhHObLKF3s23pXKsFmlKcL6F3mAf+P7MfiE+9KKJ3mCyKNt4Hkl68FJpQpxGfS70ooneYLIoo3geSXqIUm1CmFZ5SnC+hd5gH+xfrQIpEsX6ITr0FmF7MCaV0mCyhXNlMzBuzH4gY8EnbG70o
+
