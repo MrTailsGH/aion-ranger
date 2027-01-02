@@ -840,3 +840,96 @@
     	20
     TIp+kV6ldJgH5h/8QIpEsQeKUpwvoVzWV8cL4QeSc5ss03ObLNVSnC+hXNRBwQqzH6V0mF6ldJgsijDBZvwf/U73PP5W2z3wVdwX/kuKRJwvoXfqKKJ3mCyKKvBCikSxB+Yu0nHJEvp66hHiVusf4VHBEf8HhHObLKF3s23pXKsFmlKcL6F3mAf+P7MfiE+9KKJ3mCyKNt4Hkl68FJpQpxGfS70ooneYLIoo3geSXqIUm1CmFZ5SnC+hd5gH+xfrQIpEsX6ITr0FmF7MCaV0mCyhXNlMzBuzH4gY8EnbG70o
 
+
+## 2027-01-02 — Johnpal — Gearing Path/Guides
+
+Добавлено строк: 201, удалено: 239. [Открыть гайд](https://docs.google.com/document/d/1aHnkPMLdt-n4yClxq2dvuStCciKQ-jYimFOmRBaohKE/edit)
+
+**Добавлено:**
+
+    2. Sorc Daevanion Board (Updated 1/1/27)
+    3. Sorc Skills and Specialties (Updated 1/1/27)
+    4. Sorc Macro & Rotation (Updated 1/1/27)
+    5. Sorc Stigma (Updated 1/1/27)
+    2. Templar Daevanion Board (Updated 1/1/27)
+    4. Templar Stigmas (Updated 1/1/27)
+    5. Templar Macro (Updated 1/1/27)
+    90
+    	10*
+    	10*
+    	10*
+    	10*
+    	410
+    	15*
+    	450
+    	20*
+    Outlands Shop
+            (Fortnite BR)
+                                                             * Abyss Farm Siege
+                                                             * Abyss Commands
+                                                             * Nornir Commands
+                                                             * Duties
+                                                             * Abyss Corridors
+                                                             * Supply Request
+    Sorc
+                                                             1. Sorc Information
+                                                             2. Sorc Daevanion Board
+                                                             3. Sorc Skills and Specialties
+                                                             4. Sorc Macro & Rotation
+                                                             5. Sorc Stigma
+                                                             6. Sorc Stat Prio
+                                                             * There’s some min maxing to be down for focusing on damage or accuracy as well as damage reduction.  This setup will get you mostly started.
+                                                             * We re-worked for focus on damage and crit and lost 1.5% damage tolerance 2026.11.4
+    45/45
+    90
+                                                             * Wish
+                                                             * Hellfire
+                                                             * Blaze
+                                                             * Flame Arrow
+                                                             * NOTE: Skill levels may have different priorities.
+    … и ещё 161
+
+**Удалено:**
+
+    Sorc (Out of date)
+    2. Sorc Daevanion Board
+    3. Sorc Skills and Specialties
+    4. Sorc Macro & Rotation
+    5. Sorc Stigma
+    Templar  (Out of date)
+    2. Templar Daevanion Board
+    4. Templar Stigmas
+    5. Templar Macro
+    ACTIVE SKILLS
+    Snipe
+    Tempest Shot
+    Snare Shot
+    Marking Shot
+    Drill Dart
+    Arrow Scattershot
+    Explosion Trap
+    Burst Arrow
+    Suppressing Arrow
+    Deadshot
+    Defiance
+    Gale Arrow
+    PASSIVE SKILLS
+    Concentrated Fire
+    Wind Vigor
+    Focused Eye
+    Hunters Resolve
+    Unyielding Resolve
+    Rooting Eye
+    Melee Fire
+    Revitalization Contract
+    Hunters Soul
+    Nightmare Dungeon Shop
+    You can clear the first 10 levels of the far left bosses (First column and spend on Daevanion crystals and stigma shards.  After that you should hold for the statue after Zikel.
+          * Abyss Farm Siege
+          * Abyss Commands
+          * Nornir Commands
+          * Duties
+          * Abyss Corridors
+          * Supply Request
+    … и ещё 199
+
